@@ -15,7 +15,7 @@ export const config = {
   /* --- Contact ----------------------------------------------------------- */
   email: 'boris@szelcsanyi.net',
   phone: '', // optional, e.g. '+41 79 000 00 00' — leave '' to hide
-  availability: 'Available Q3 · 2 slots', // shown in the status badge
+  availability: 'Available from January 2027', // shown in the status badge
 
   /* --- Scheduling (Cal.com) ---------------------------------------------
    *  /contact renders Cal.com's inline embed instead of a form.
