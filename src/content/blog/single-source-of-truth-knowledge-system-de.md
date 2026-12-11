@@ -1,12 +1,12 @@
 ---
-title: Eine Quelle der Wahrheit für das Wissen eines Franchise-Systems – und was sich ändert, wenn die KI offline laufen muss
+title: Eine Single Source of Truth für das Wissen eines Franchise-Systems – und was sich ändert, wenn die KI offline laufen muss
 date: 2026-12-04
 lang: de
 translationKey: single-source-of-truth-knowledge-system
 excerpt: Wie ich Fragdo, einen KI-Wissensassistenten für Franchise-Gastronomie, um eine Single Source of Truth aufgebaut habe – und wie dasselbe Design auf eigener Hardware läuft, wenn das Modell das Haus nicht verlassen darf.
 seoTitle: Single Source of Truth für ein KI-Wissenssystem
 seoDescription: >-
-  Wie ich die Wissensschicht von Fragdo entworfen habe: eine Quelle der Wahrheit, Rechteprüfung vor dem Modell und ein lokaler KI-Kern, der offline läuft.
+  Wie ich die Wissensschicht von Fragdo entworfen habe: Single Source of Truth, Rechteprüfung vor dem Modell und ein lokaler KI-Kern, der offline läuft.
 tags: Architecture, AI, Security
 readingTime: 9 Min. Lesezeit
 firstHand: true
@@ -60,7 +60,7 @@ Jedes Franchise-System, das ich mir angesehen habe, hat dasselbe Problem. Die Re
 
 [Fragdo](https://fragdo.com/) ist der KI-Wissensassistent, dessen Entwicklung ich als Tech Lead verantworte. Filialen stellen eine Frage in normaler Sprache, getippt oder gesprochen, und bekommen die Antwort aus den eigenen Unterlagen und Daten des Systems – mit Quelle. Ich habe Konzept und Architektur entworfen und das MVP gebaut. In diesem Beitrag geht es um die Entscheidung, auf der alles andere aufbaut: was die Single Source of Truth eigentlich ist und wie sie die Wahrheit bleibt, wenn Berechtigungen, Versionen und Ausfälle ins Spiel kommen.
 
-## Eine Quelle der Wahrheit ist keine Kopie von allem
+## Eine Single Source of Truth ist keine Kopie von allem
 
 Das naheliegende Design zieht jedes Dokument ins KI-System und erklärt diese Kopie zur Wahrheit. Es scheitert im ersten Monat. Das Handbuch wird in SharePoint geändert, die Kopie nicht – und schon gibt es fünf Stellen statt vier.
 
@@ -77,7 +77,7 @@ Diese Trennung macht „Single Source of Truth“ zu einer Eigenschaft, die man 
 
 In Fragdo nennt jede Antwort das Dokument, ein Klick zeigt die Stelle. Das ist keine Dekoration, sondern der Mechanismus, der das System ehrlich hält: Die Crew kann nachprüfen, der Franchisenehmer sieht, dass die Antwort aus dem aktuellen Handbuch kommt, und die Zentrale sieht, wo das Handbuch selbst unklar ist.
 
-Die zweite Hälfte der Regel zählt genauso: **Steht es nicht in den Unterlagen, sagt der Assistent das.** Ein Assistent, der Lücken mit plausiblem Text füllt, schafft still eine sechste Quelle der Wahrheit – die Fantasie des Modells. Wird „Das steht nicht in Ihren Unterlagen“ als richtige Antwort behandelt, wird jede Lücke zum Hinweis an die Zentrale, etwas aufzuschreiben.
+Die zweite Hälfte der Regel zählt genauso: **Steht es nicht in den Unterlagen, sagt der Assistent das.** Ein Assistent, der Lücken mit plausiblem Text füllt, schafft still eine sechste Stelle, an der die Wahrheit liegen soll – die Fantasie des Modells. Wird „Das steht nicht in Ihren Unterlagen“ als richtige Antwort behandelt, wird jede Lücke zum Hinweis an die Zentrale, etwas aufzuschreiben.
 
 ## Berechtigungen werden geprüft, bevor das Modell Text sieht
 

@@ -89,28 +89,48 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: 'onduty',
+    slug: 'linkhaunt',
     ref: 'P-01',
-    name: 'OnDuty',
-    url: 'https://www.onduty.tech/',
-    role: 'Co-Founder & CTO',
-    period: 'Jan 2026 — now',
+    name: 'Linkhaunt',
+    url: 'https://linkhaunt.com/',
+    role: 'Tech Lead',
+    period: 'Dec 2026 — now',
     status: 'Building',
-    domain: 'Security & field-ops SaaS',
-    tagline: 'The digital backbone for modern field teams.',
+    domain: 'SEO tooling · link building',
+    tagline: 'Find the dead links in your niche and get them pointed at you.',
     summary:
-      'A cloud platform that folds scheduling, guard control, time tracking, and billing into one operating system for security and field-service companies.',
+      'A tool that reads the directories and trade sites in a niche and lists every link to a website that no longer exists — with the page and link text, ready for outreach. Free domains are flagged too.',
     problem:
-      'Security firms run on spreadsheets, WhatsApp, and paper handovers. Shifts, GPS check-ins, working-time law (AZG), and invoicing all live in different places and never reconcile.',
+      'Broken-link building works, but finding the dead links across a niche’s directories and trade sites by hand means days of crawling and checking.',
     work:
-      'I architect and lead the development end to end: real-time location and GPS-verified check-ins, an AI-assisted scheduling engine, working-time and collective-agreement logic computed on read, and a billing pipeline — all GDPR-compliant and EU-hosted in Vienna.',
+      'As tech lead I designed the concept and the architecture and am building the MVP.',
     outcome:
-      'One system from roster to invoice, so operators run their teams in real time instead of reconstructing the day after it happened.',
-    stack: ['TypeScript', 'Node.js', 'React', 'Postgres', 'React Native', 'AWS'],
+      'The MVP is in development since December 2026; the long-term goals are still to be set.',
+    stack: [],
+  },
+  {
+    slug: 'fragdo',
+    ref: 'P-02',
+    name: 'Fragdo',
+    url: 'https://fragdo.com/',
+    role: 'Tech Lead',
+    period: '2026 — now',
+    status: 'Live',
+    domain: 'AI knowledge management · franchise gastronomy',
+    tagline: 'System knowledge, as fast as a question.',
+    summary:
+      'An AI assistant and knowledge base for franchise and system gastronomy: branches ask about recipes, HACCP and key figures, and every answer cites its source.',
+    problem:
+      'In a franchise system, recipes, hygiene rules, HACCP checklists and key figures are spread across manuals, PDFs and spreadsheets — so branch staff call head office or guess.',
+    work:
+      'As tech lead I designed the concept and the architecture and built the MVP: one place where a branch asks a question in plain language and gets the answer from the system’s own documents, with the source attached.',
+    outcome:
+      'The MVP has been live since October 2026. The long-term roadmap is the next piece of work.',
+    stack: [],
   },
   {
     slug: 'nisura',
-    ref: 'P-02',
+    ref: 'P-03',
     name: 'Nisura',
     url: 'https://nisura.eu/',
     role: 'Founder & CTO',
@@ -129,8 +149,28 @@ export const projects: Project[] = [
     stack: ['TypeScript', 'Node.js', 'Postgres', 'Python', 'Threat Intel APIs'],
   },
   {
+    slug: 'onduty',
+    ref: 'P-04',
+    name: 'OnDuty',
+    url: 'https://www.onduty.tech/',
+    role: 'Co-Founder & CTO',
+    period: 'Jan 2026 — now',
+    status: 'Building',
+    domain: 'Security & field-ops SaaS',
+    tagline: 'The digital backbone for modern field teams.',
+    summary:
+      'A cloud platform that folds scheduling, guard control, time tracking, and billing into one operating system for security and field-service companies.',
+    problem:
+      'Security firms run on spreadsheets, WhatsApp, and paper handovers. Shifts, GPS check-ins, working-time law (AZG), and invoicing all live in different places and never reconcile.',
+    work:
+      'I architect and lead the development end to end: real-time location and GPS-verified check-ins, an AI-assisted scheduling engine, working-time and collective-agreement logic computed on read, and a billing pipeline — all GDPR-compliant and EU-hosted in Vienna.',
+    outcome:
+      'One system from roster to invoice, so operators run their teams in real time instead of reconstructing the day after it happened.',
+    stack: ['TypeScript', 'Node.js', 'React', 'Postgres', 'React Native', 'AWS'],
+  },
+  {
     slug: 'booksecurity',
-    ref: 'P-03',
+    ref: 'P-05',
     name: 'BookSecurity',
     url: 'https://www.booksecurity.ae/',
     role: 'Lead Developer',
@@ -150,7 +190,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'yukbul',
-    ref: 'P-04',
+    ref: 'P-06',
     name: 'Yükbul',
     url: 'https://yukbul.tr/',
     role: 'Lead Developer & Architect',
@@ -169,28 +209,8 @@ export const projects: Project[] = [
     stack: ['TypeScript', 'Node.js', 'WhatsApp API', 'Postgres', 'NLP'],
   },
   {
-    slug: 'psm-austria',
-    ref: 'P-05',
-    name: 'PSM Austria',
-    url: 'https://psm-austria.at/',
-    role: 'Technical Advisor',
-    period: '2024 — now',
-    status: 'Advisory',
-    domain: 'Physical security services',
-    tagline: 'Your partner for professional security.',
-    summary:
-      'One of Austria’s established security firms — 800+ licensed experts across event, facility, and personnel protection — modernising how its operations run.',
-    problem:
-      'A large, field-heavy operation carrying years of process debt needed a credible path from manual coordination to digital, real-time operations.',
-    work:
-      'I advise on technology strategy and architecture: where to digitise, what to build versus buy, and how to bring field operations onto modern, compliant tooling without disrupting live deployments.',
-    outcome:
-      'A pragmatic roadmap that turns an experienced physical-security operator into a digitally-run one, step by step.',
-    stack: ['Advisory', 'Architecture', 'Build-vs-buy', 'Compliance'],
-  },
-  {
     slug: 'easyprep',
-    ref: 'P-06',
+    ref: 'P-07',
     name: 'EasyPrep',
     url: 'https://easyprep.ch/en/about',
     role: 'Early Architecture & Technical Advisor',
@@ -209,8 +229,48 @@ export const projects: Project[] = [
     stack: ['Advisory', 'Architecture', 'Scaling', 'EdTech'],
   },
   {
+    slug: 'psm-uae',
+    ref: 'P-08',
+    name: 'PSM UAE',
+    url: 'https://psm-uae.com/',
+    role: 'Technical Advisor',
+    period: 'Ongoing',
+    status: 'Advisory',
+    domain: 'Security services · Dubai',
+    tagline: 'Bodyguard, close protection and event security in Dubai.',
+    summary:
+      'A SIRA-licensed security company in Dubai offering close protection, event security, armed protection, VIP transport and villa security, around the clock.',
+    problem:
+      'Close protection, events and VIP transport run 24/7 across many clients and locations, and every assignment has to be staffed, coordinated and documented to licensing standards.',
+    work:
+      'I advise on technology strategy and the digitisation of operations — what to digitise first, what to build and what to buy, and how teams move onto modern, compliant tools without disrupting running assignments.',
+    outcome:
+      'Technical decisions made with the trade-offs on the table, so the company can make the final call itself as it grows.',
+    stack: [],
+  },
+  {
+    slug: 'psm-austria',
+    ref: 'P-09',
+    name: 'PSM Austria',
+    url: 'https://psm-austria.at/',
+    role: 'Technical Advisor',
+    period: '2024 — now',
+    status: 'Advisory',
+    domain: 'Physical security services',
+    tagline: 'Your partner for professional security.',
+    summary:
+      'One of Austria’s established security firms — 800+ licensed experts across event, facility, and personnel protection — modernising how its operations run.',
+    problem:
+      'A large, field-heavy operation carrying years of process debt needed a credible path from manual coordination to digital, real-time operations.',
+    work:
+      'I advise on technology strategy and architecture: where to digitise, what to build versus buy, and how to bring field operations onto modern, compliant tooling without disrupting live deployments.',
+    outcome:
+      'A pragmatic roadmap that turns an experienced physical-security operator into a digitally-run one, step by step.',
+    stack: ['Advisory', 'Architecture', 'Build-vs-buy', 'Compliance'],
+  },
+  {
     slug: 'nu-education',
-    ref: 'P-07',
+    ref: 'P-10',
     name: 'nu. education',
     url: 'https://nu.education/',
     role: 'Software Engineering & Backend Lead',
@@ -227,66 +287,6 @@ export const projects: Project[] = [
     outcome:
       'A dependable backend and delivery pipeline that scaled with the product. I moved from Software Engineer to Backend Lead and then Software Engineering Lead.',
     stack: ['Java', 'Spring Boot', 'Kubernetes', 'Docker', 'Postgres', 'AWS'],
-  },
-  {
-    slug: 'fragdo',
-    ref: 'P-08',
-    name: 'Fragdo',
-    url: 'https://fragdo.com/',
-    role: 'Tech Lead',
-    period: '2026 — now',
-    status: 'Live',
-    domain: 'AI knowledge management · franchise gastronomy',
-    tagline: 'System knowledge, as fast as a question.',
-    summary:
-      'An AI assistant and knowledge base for franchise and system gastronomy: branches ask about recipes, HACCP and key figures, and every answer cites its source.',
-    problem:
-      'In a franchise system, recipes, hygiene rules, HACCP checklists and key figures are spread across manuals, PDFs and spreadsheets — so branch staff call head office or guess.',
-    work:
-      'As tech lead I designed the concept and the architecture and built the MVP: one place where a branch asks a question in plain language and gets the answer from the system’s own documents, with the source attached.',
-    outcome:
-      'The MVP has been live since October 2026. The long-term roadmap is the next piece of work.',
-    stack: [],
-  },
-  {
-    slug: 'linkhaunt',
-    ref: 'P-09',
-    name: 'Linkhaunt',
-    url: 'https://linkhaunt.com/',
-    role: 'Tech Lead',
-    period: 'Dec 2026 — now',
-    status: 'Building',
-    domain: 'SEO tooling · link building',
-    tagline: 'Find the dead links in your niche and get them pointed at you.',
-    summary:
-      'A tool that reads the directories and trade sites in a niche and lists every link to a website that no longer exists — with the page and link text, ready for outreach. Free domains are flagged too.',
-    problem:
-      'Broken-link building works, but finding the dead links across a niche’s directories and trade sites by hand means days of crawling and checking.',
-    work:
-      'As tech lead I designed the concept and the architecture and am building the MVP.',
-    outcome:
-      'The MVP is in development since December 2026; the long-term goals are still to be set.',
-    stack: [],
-  },
-  {
-    draft: true,
-    slug: 'astrotec',
-    ref: 'P-10',
-    name: 'Astrotec',
-    url: 'https://www.astrotec.at/',
-    role: 'Technical Advisor',
-    period: 'TODO — since when?',
-    status: 'Advisory',
-    domain: 'Digitisation & security · construction',
-    tagline: 'Security a family business can actually weigh up.',
-    summary:
-      'A Vienna waterproofing and sealing contractor working across Austria, whose public web presence needed a security review and concrete remediation.',
-    problem:
-      'TODO — what was the state before? (exposed origin, outdated CMS, no monitoring, something else)',
-    work:
-      'I advise on digitising the business and reviewed the security of the website, implementing concrete measures and setting out the risks so they could be weighed without a technical background — what was necessary, and what was not.',
-    outcome: 'TODO — what changed, ideally with a number or a before/after.',
-    stack: ['TODO'],
   },
   {
     draft: true,
@@ -310,8 +310,28 @@ export const projects: Project[] = [
   },
   {
     draft: true,
-    slug: 'anonymus',
+    slug: 'astrotec',
     ref: 'P-12',
+    name: 'Astrotec',
+    url: 'https://www.astrotec.at/',
+    role: 'Technical Advisor',
+    period: 'TODO — since when?',
+    status: 'Advisory',
+    domain: 'Digitisation & security · construction',
+    tagline: 'Security a family business can actually weigh up.',
+    summary:
+      'A Vienna waterproofing and sealing contractor working across Austria, whose public web presence needed a security review and concrete remediation.',
+    problem:
+      'TODO — what was the state before? (exposed origin, outdated CMS, no monitoring, something else)',
+    work:
+      'I advise on digitising the business and reviewed the security of the website, implementing concrete measures and setting out the risks so they could be weighed without a technical background — what was necessary, and what was not.',
+    outcome: 'TODO — what changed, ideally with a number or a before/after.',
+    stack: ['TODO'],
+  },
+  {
+    draft: true,
+    slug: 'anonymus',
+    ref: 'P-13',
     name: 'Anonymus',
     url: 'https://www.anonymus.ltd/',
     role: 'Security Partner',
@@ -323,24 +343,6 @@ export const projects: Project[] = [
       'A Prague-based, vendor-independent security and risk-management consultancy serving companies and public authorities, whose services span risk analysis, crisis management, background checks, and custom security software.',
     problem: 'TODO — what do they bring you in for?',
     work: 'TODO — what does the partnership actually cover? (technical due diligence, secure software delivery, cyber assessments)',
-    outcome: 'TODO — what changed, ideally with a number or a before/after.',
-    stack: ['TODO'],
-  },
-  {
-    draft: true,
-    slug: 'psm-uae',
-    ref: 'P-13',
-    name: 'PSM UAE',
-    url: 'https://psm-uae.com/',
-    role: 'Technical Advisor',
-    period: 'TODO — since when?',
-    status: 'Advisory',
-    domain: 'Security services · Dubai',
-    tagline: 'TODO — one line, in their words or yours.',
-    summary:
-      'A SIRA-licensed security company in Dubai offering close protection, event security, armed protection, VIP transport and villa security.',
-    problem: 'TODO — what do they bring you in for?',
-    work: 'TODO — what does the advisory cover?',
     outcome: 'TODO — what changed, ideally with a number or a before/after.',
     stack: ['TODO'],
   },

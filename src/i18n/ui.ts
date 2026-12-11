@@ -78,7 +78,7 @@ const en = {
         'I’ve been the first engineer at seed-stage startups and the person brought in to steady systems at scale. I care about the unglamorous things — clear boundaries, honest observability, and code the next person can read.',
       aboutCta: 'More about me',
       writingEyebrow: 'Writing',
-      writingTitle: 'Notes from the work.',
+      writingTitle: 'Notes and opinions.',
       hiringEyebrow: 'Hiring',
       hiringTitle: 'I also recruit senior tech talent — globally.',
       hiringBody:
@@ -157,9 +157,9 @@ const en = {
     },
     blog: {
       eyebrow: 'Writing',
-      title: 'Notes from the work.',
+      title: 'Notes and opinions.',
       intro:
-        'Field notes on building dependable systems, reading slow queries, and doing consulting that actually leaves a team stronger.',
+        'Field notes on building dependable systems, reading slow queries, and doing consulting that actually leaves a team stronger — plus personal opinions on technology, security and digital rights.',
       sourcesCount: 'sources',
       tagEyebrow: 'posts',
     },
@@ -268,7 +268,7 @@ export const ui: Record<'en' | 'de', UI> = {
         'Ich war erster Entwickler in Seed-Startups und der, den man holt, wenn ein gewachsenes System wieder ruhig laufen soll. Mir liegen die unspektakulären Dinge: klare Grenzen zwischen Komponenten, ehrliche Observability und Code, den der Nächste lesen kann.',
       aboutCta: 'Mehr über mich',
       writingEyebrow: 'Beiträge',
-      writingTitle: 'Notizen aus der Arbeit.',
+      writingTitle: 'Notizen und Meinungen.',
       hiringEyebrow: 'Stellen',
       hiringTitle: 'Ich vermittle außerdem erfahrene Tech-Spezialisten — weltweit.',
       hiringBody:
@@ -347,9 +347,9 @@ export const ui: Record<'en' | 'de', UI> = {
     },
     blog: {
       eyebrow: 'Beiträge',
-      title: 'Notizen aus der Arbeit.',
+      title: 'Notizen und Meinungen.',
       intro:
-        'Notizen aus der Praxis: verlässliche Systeme bauen, langsame Queries lesen und beraten, sodass ein Team danach stärker dasteht.',
+        'Notizen aus der Praxis: verlässliche Systeme bauen, langsame Queries lesen und beraten, sodass ein Team danach stärker dasteht. Dazu persönliche Meinungen zu Technik, Sicherheit und digitalen Grundrechten.',
       sourcesCount: 'Quellen',
       tagEyebrow: 'Beiträge',
     },

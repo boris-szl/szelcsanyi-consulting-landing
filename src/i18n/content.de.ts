@@ -77,6 +77,20 @@ export const projectsDe: Record<string, ProjectDe> = {
     outcome:
       'Fahrer hören auf zu scrollen und bekommen passende Ladungen zugestellt, ohne eine neue App lernen zu müssen.',
   },
+  'psm-uae': {
+    role: 'Technischer Berater',
+    period: 'Laufend',
+    status: 'Beratung',
+    domain: 'Sicherheitsdienste · Dubai',
+    tagline: 'Personenschutz, Close Protection und Veranstaltungsschutz in Dubai.',
+    summary:
+      'Ein SIRA-lizenziertes Sicherheitsunternehmen in Dubai mit Personenschutz, Veranstaltungsschutz, bewaffnetem Schutz, VIP-Transport und Villenbewachung, rund um die Uhr.',
+    problem:
+      'Personenschutz, Veranstaltungen und VIP-Transport laufen rund um die Uhr für viele Kunden und Orte – und jeder Einsatz muss nach Lizenzvorgaben besetzt, koordiniert und dokumentiert werden.',
+    work: 'Ich berate zu Technologiestrategie und Digitalisierung des Betriebs: was zuerst digitalisiert wird, was selbst gebaut und was zugekauft wird, und wie die Teams auf moderne, konforme Werkzeuge kommen, ohne laufende Einsätze zu stören.',
+    outcome:
+      'Technische Entscheidungen mit offen benannten Abwägungen, damit das Unternehmen beim Wachsen selbst die letzte Entscheidung treffen kann.',
+  },
   'psm-austria': {
     role: 'Technischer Berater',
     period: '2024 — heute',
