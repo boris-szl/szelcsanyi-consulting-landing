@@ -29,7 +29,7 @@ export function personNode(): Node {
     '@id': PERSON_ID,
     name: config.owner,
     givenName: 'Boris',
-    familyName: 'Szelcsányi',
+    familyName: 'Szelcsanyi',
     jobTitle: config.role,
     description: config.tagline,
     url: `${SITE}/about`,

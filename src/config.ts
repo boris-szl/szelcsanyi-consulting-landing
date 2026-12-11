@@ -7,7 +7,7 @@ export const config = {
   /* --- Identity ---------------------------------------------------------- */
   brand: 'szelcsanyi', // shown in the two-tone wordmark: "szelcsanyi" + "consulting"
   brandFull: 'szelcsanyi consulting',
-  owner: 'Boris Szelcsányi', // your full display name (hero datasheet, footer, alt text)
+  owner: 'Boris Szelcsanyi', // your full display name (hero datasheet, footer, alt text)
   role: 'Freelance Software Engineer & Fractional CTO',
   tagline:
     'I design, build, and lead the engineering behind security-tech and marketplace products.',
@@ -61,7 +61,7 @@ export const config = {
     siteUrl: 'https://szelcsanyi.net',
     title: 'szelcsanyi consulting — Software engineering, shipped',
     description:
-      'Boris Szelcsányi — freelance software engineer and fractional CTO. I lead the engineering behind security-tech and marketplace products across the EU, UAE and Turkey.',
+      'Boris Szelcsanyi — freelance software engineer and fractional CTO. I lead the engineering behind security-tech and marketplace products across the EU, UAE and Turkey.',
   },
 } as const
 
