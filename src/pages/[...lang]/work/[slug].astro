@@ -131,12 +131,16 @@ const jsonLd = [
             ))
           }
         </dl>
-        <div class="border-t border-line px-5 py-4">
-          <span class="mono-label">{s.common.stack}</span>
-          <div class="mt-3 flex flex-wrap gap-2">
-            {project.stack.map((tech) => <Badge>{tech}</Badge>)}
-          </div>
-        </div>
+        {
+          project.stack.length > 0 && (
+            <div class="border-t border-line px-5 py-4">
+              <span class="mono-label">{s.common.stack}</span>
+              <div class="mt-3 flex flex-wrap gap-2">
+                {project.stack.map((tech) => <Badge>{tech}</Badge>)}
+              </div>
+            </div>
+          )
+        }
       </div>
     </aside>
   </div>

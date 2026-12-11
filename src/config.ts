@@ -15,7 +15,7 @@ export const config = {
   /* --- Contact ----------------------------------------------------------- */
   email: 'boris@szelcsanyi.net',
   phone: '', // optional, e.g. '+41 79 000 00 00' — leave '' to hide
-  availability: 'Available Q3 · 2 slots', // shown in the status badge
+  availability: 'Available from January 2027', // shown in the status badge
 
   /* --- Scheduling (Cal.com) ---------------------------------------------
    *  /contact renders Cal.com's inline embed instead of a form.
@@ -51,7 +51,8 @@ export const config = {
       city: 'St. Gallen',
       country: 'Switzerland',
     },
-    uid: '', // TODO: CHE-xxx.xxx.xxx if you want it shown
+    uid: 'CHE-168.929.814', // UID-Register; VAT-registered
+    vatRegistered: true, // shown as "CHE-… MWST"
     jurisdiction: 'Handelsregister Kanton St. Gallen',
   },
 
