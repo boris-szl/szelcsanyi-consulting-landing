@@ -66,6 +66,12 @@ export function businessNode(): Node {
     '@id': BUSINESS_ID,
     name: config.brandFull,
     legalName: config.legal.entityName,
+    ...(config.legal.uid
+      ? {
+          taxID: config.legal.uid,
+          ...(config.legal.vatRegistered ? { vatID: `${config.legal.uid} MWST` } : {}),
+        }
+      : {}),
     description: config.seo.description,
     founder: { '@id': PERSON_ID },
     url: SITE,

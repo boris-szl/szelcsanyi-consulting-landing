@@ -51,7 +51,8 @@ export const config = {
       city: 'St. Gallen',
       country: 'Switzerland',
     },
-    uid: '', // TODO: CHE-xxx.xxx.xxx if you want it shown
+    uid: 'CHE-168.929.814', // UID-Register; VAT-registered
+    vatRegistered: true, // shown as "CHE-… MWST"
     jurisdiction: 'Handelsregister Kanton St. Gallen',
   },
 

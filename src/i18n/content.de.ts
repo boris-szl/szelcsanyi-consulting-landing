@@ -50,7 +50,7 @@ export const projectsDe: Record<string, ProjectDe> = {
       'Eine führende Nischenposition für CRQ in der EU: Exponierung in Geld und gesetzlicher Haftung ausgedrückt, mit Quellenangabe für jede einzelne Zahl.',
   },
   booksecurity: {
-    role: 'Lead Developer & Architekt',
+    role: 'Lead Developer',
     period: '2026 — heute',
     status: 'Live',
     domain: 'Sicherheitsdienste auf Abruf',
@@ -59,7 +59,7 @@ export const projectsDe: Record<string, ProjectDe> = {
       'Ein mobiler Marktplatz, der Privatpersonen und Veranstalter in Dubai und Abu Dhabi mit SIRA-lizenzierten Sicherheitskräften verbindet — auf Abruf und ohne Vertragsbindung.',
     problem:
       'Eine geprüfte, lizenzierte Sicherheitskraft zu buchen bedeutete Telefonate, Verträge und Tage des Wartens — ohne jede Möglichkeit, Angebot und Buchung in Echtzeit zusammenzubringen.',
-    work: 'Ich verantworte die Architektur: ein zweiseitiger Buchungsmarktplatz mit Lizenz- und Prüfprozessen, Echtzeit-Zuordnung und Disposition der Kräfte, Zahlungsabwicklung und einer mobilen App für beide Seiten.',
+    work: 'Ich habe den mobilen Prototyp gebaut und leite die Entwicklung: ein zweiseitiger Buchungsmarktplatz mit Lizenz- und Prüfprozessen, Echtzeit-Zuordnung und Disposition der Kräfte, Zahlungsabwicklung und einer mobilen App für beide Seiten.',
     outcome:
       'Schutz auf Abruf, in unter einer Minute vom Telefon aus gebucht — jede Sicherheitskraft SIRA-geprüft.',
   },
@@ -92,7 +92,7 @@ export const projectsDe: Record<string, ProjectDe> = {
       'Eine pragmatische Roadmap, die aus einem erfahrenen Sicherheitsdienstleister Schritt für Schritt einen digital geführten Betrieb macht.',
   },
   easyprep: {
-    role: 'Technischer Berater',
+    role: 'Frühe Architektur & technische Beratung',
     period: '2026 — heute',
     status: 'Beratung',
     domain: 'EdTech / Prüfungsvorbereitung',
@@ -101,9 +101,37 @@ export const projectsDe: Record<string, ProjectDe> = {
       'Eine Schweizer Online-Plattform, die Lernende mit strukturierten Übungen und Rückmeldung auf Prüfungen mit hohem Einsatz vorbereitet.',
     problem:
       'Prüfungsvorbereitung verteilt sich auf PDFs, alte Fragensammlungen und Bauchgefühl — mit wenig Anhaltspunkten, ob jemand tatsächlich bereit ist.',
-    work: 'Ich berate zu Plattformarchitektur und technischer Roadmap: wie Inhalte und Übungslogik verlässlich skalieren und wo Entwicklungsaufwand den größten Lernerfolg pro Franken bringt.',
+    work: 'Ich war für die frühe Architektur der Plattform verantwortlich und berate zur technischen Roadmap: wie Inhalte und Übungslogik verlässlich skalieren und wo Entwicklungsaufwand den größten Lernerfolg pro Franken bringt.',
     outcome:
       'Eine klarere technische Richtung für ein Lernprodukt, das am Prüfungstag verlässlich sein und zugleich günstig wachsen muss.',
+  },
+  fragdo: {
+    role: 'Tech Lead',
+    period: '2026 — heute',
+    status: 'Live',
+    domain: 'KI-Wissensmanagement · Franchise-Gastronomie',
+    tagline: 'Ihr Systemwissen, so schnell wie eine Frage.',
+    summary:
+      'Ein KI-Assistent und Wissensmanagement für Franchise- und Systemgastronomie: Filialen fragen nach Rezepturen, HACCP und Kennzahlen, und jede Antwort nennt ihre Quelle.',
+    problem:
+      'In einem Franchisesystem liegen Rezepturen, Hygieneregeln, HACCP-Checklisten und Kennzahlen verstreut in Handbüchern, PDFs und Tabellen — also ruft die Filiale in der Zentrale an oder rät.',
+    work: 'Als Tech Lead habe ich Konzept und Architektur entworfen und das MVP gebaut: ein Ort, an dem eine Filiale in normaler Sprache fragt und die Antwort aus den eigenen Systemunterlagen bekommt, mit Quelle.',
+    outcome:
+      'Das MVP ist seit Oktober 2026 live. Die langfristige Roadmap ist der nächste Schritt.',
+  },
+  linkhaunt: {
+    role: 'Tech Lead',
+    period: 'Dez. 2026 — heute',
+    status: 'In Entwicklung',
+    domain: 'SEO-Tooling · Linkbuilding',
+    tagline: 'Die toten Links Ihrer Nische finden — und auf sich umleiten lassen.',
+    summary:
+      'Ein Tool, das die Verzeichnisse und Fachseiten einer Nische liest und jeden Link auf eine nicht mehr existierende Website auflistet — mit Seite und Linktext, bereit für die Ansprache. Freie Domains werden ebenfalls markiert.',
+    problem:
+      'Broken-Link-Building funktioniert, aber die toten Links in den Verzeichnissen und Fachseiten einer Nische von Hand zu finden, heißt tagelang crawlen und prüfen.',
+    work: 'Als Tech Lead habe ich Konzept und Architektur entworfen und baue das MVP.',
+    outcome:
+      'Das MVP ist seit Dezember 2026 in Entwicklung; die langfristigen Ziele werden noch festgelegt.',
   },
   'nu-education': {
     role: 'Software Engineering & Backend Lead',
@@ -162,7 +190,7 @@ export const servicesDe: Record<string, ServiceDe> = {
     title: 'Technische Beratung',
     summary: 'Ein zweites erfahrenes Augenpaar.',
     detail:
-      'Architektur-Reviews, Make-or-Buy-Entscheidungen, Sicherheits- und Compliance-Lage sowie ein Realitätscheck für die Roadmap. Teilzeit eingebunden oder projektweise — direkt, mit offen benannten Abwägungen.',
+      'Architektur-Reviews, Make-or-Buy-Entscheidungen, Sicherheits- und Compliance-Lage sowie ein Realitätscheck für die Roadmap. Teilzeit eingebunden oder projektweise — direkt, mit offen benannten Abwägungen. Ich berate Sicherheitsunternehmen in Österreich und den VAE bei der Digitalisierung ihres Betriebs.',
   },
 }
 
