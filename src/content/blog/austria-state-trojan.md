@@ -94,9 +94,9 @@ The state can already monitor phone calls and texts, collect metadata, observe s
 
 ## Once the tool exists, it will be used for more
 
-Today the law covers only the DSN and only attacks punishable by at least ten years in prison. I don't believe it will stay that way. Once the software is bought, paid for and normalised, the next request writes itself: organised crime, drugs, money laundering, tax fraud. Each step will sound reasonable on its own.
+Today the law covers only the DSN and only attacks on the constitutional order punishable by at least ten years in prison, plus espionage. I don't believe it will stay that way. Once the software is bought, paid for and normalised, the next request writes itself: organised crime, drugs, money laundering, tax fraud. Each step will sound reasonable on its own.
 
-Germany shows how this goes. Its state trojan has been allowed since 2017, and use more than doubled within a few years: from 64 approvals in 2019 to 130 in 2023. In 2025 the Federal Constitutional Court had to step in and ban its use for minor offences.
+Germany shows how quickly use grows once the tool exists. Its state trojan has been allowed since 2017, and use more than doubled within a few years: from 64 approvals in 2019 to 130 in 2023. In 2025 the Federal Constitutional Court had to step in and ban its use for minor offences.
 
 Austria also has its own spyware industry: in 2022 Microsoft linked a Vienna-based company, DSIRF, to spyware found on victims' devices. And in 2019 the VfGH already struck down the last attempt at a state trojan.
 
@@ -112,7 +112,7 @@ The BVT was dissolved in 2021 and rebuilt as the DSN, partly because of these sc
 
 ## And the next step is already on the table
 
-The Austrian law hacks one phone at a time. At EU level, the plans go further: building access into the apps themselves.
+The Austrian law relies on holes in our phones. At EU level, the plans go further: building access into the apps themselves.
 
 **"Lawful access" to encrypted data.** The Commission's ProtectEU security strategy promised a Technology Roadmap on encryption in 2026. Its stated goal is to find ways for police to read encrypted data while, it claims, keeping cybersecurity and fundamental rights intact. An expert group has been working on it since December 2025, and Europol is supposed to get a new decryption capability from 2030. The Commission says it is not planning to legislate against encryption, only to develop tools. Critics point out that "lawful access" is simply the polite word for a backdoor.
 
@@ -122,7 +122,7 @@ The Austrian law hacks one phone at a time. At EU level, the plans go further: b
 
 The promise is a door that only the good guys can open. That door does not exist. Mathematics does not check whether the person holding a key has a warrant.
 
-- **A backdoor is a vulnerability by design.** A hack targets one phone. A backdoor weakens the app for every one of its users, including you, me, journalists, doctors and the government's own officials.
+- **A backdoor is a vulnerability by design.** Hacking already depends on leaving holes open. A backdoor goes further: it builds the weakness into the app, by design, for every one of its users, including you, me, journalists, doctors and the government's own officials.
 - **Keys get stolen.** Every master key, scanning system or access mechanism becomes the most valuable target for criminals and foreign intelligence services. Given the BVT story above, I would not bet on it staying safe.
 - **Client-side scanning is surveillance before encryption.** If an app checks every message on your phone before sending it, calling the chat "end-to-end encrypted" is meaningless.
 - **Serious criminals will just switch.** Open-source encryption is freely available. A backdoor mainly catches ordinary people who use ordinary apps.
@@ -135,6 +135,6 @@ The state trojan and the backdoor plans come from the same idea: that the state 
 
 The state trojan weakens everyone's security, cannot be checked from the outside, has no proven benefit and will almost certainly grow beyond its original purpose. The burden of proof should be on the government to show why we need it. It has not done that.
 
-I hope the VfGH strikes it down again. If it does not, don't expect to ever find out how it is used. The interior ministry has already refused to tell parliament which software it wants, from whom, or at what cost, [citing national security](https://www.parlament.gv.at/dokument/XXVIII/J/3916/fname_1728198.pdf). The law only requires reports to a confidential parliamentary subcommittee, whose members are bound to secrecy. The public, and the people being watched, will see none of it.
+I hope the VfGH strikes it down again. If it does not, don't expect to ever find out how it is used. The interior ministry has already refused to tell parliament which software it wants, from whom, or at what cost, [citing national security](https://www.parlament.gv.at/dokument/XXVIII/J/3916/fname_1728198.pdf). The law only requires reports to a confidential parliamentary subcommittee, whose members are bound to secrecy. The public will see none of it, and the people being watched learn about it only afterwards, if at all.
 
 That is the real problem. A tool this invasive, run in secret, by an agency with this track record, overseen only behind closed doors, is exactly what a democracy should not accept.

@@ -94,9 +94,9 @@ Der Staat kann schon heute mit richterlicher Genehmigung Telefonate und SMS übe
 
 ## Ist das Werkzeug einmal da, wird es für mehr verwendet
 
-Heute gilt das Gesetz nur für die DSN und nur für Anschläge, auf die mindestens zehn Jahre Haft stehen. Ich glaube nicht, dass es dabei bleibt. Sobald die Software gekauft, bezahlt und normal geworden ist, schreibt sich die nächste Forderung von selbst: organisierte Kriminalität, Drogen, Geldwäsche, Steuerbetrug. Jeder Schritt wird für sich genommen vernünftig klingen.
+Heute gilt das Gesetz nur für die DSN und nur für Angriffe auf die verfassungsmäßige Ordnung, auf die mindestens zehn Jahre Haft stehen, sowie für Spionage. Ich glaube nicht, dass es dabei bleibt. Sobald die Software gekauft, bezahlt und normal geworden ist, schreibt sich die nächste Forderung von selbst: organisierte Kriminalität, Drogen, Geldwäsche, Steuerbetrug. Jeder Schritt wird für sich genommen vernünftig klingen.
 
-Deutschland zeigt, wie das läuft. Dort ist der Staatstrojaner seit 2017 erlaubt, und die Nutzung hat sich innerhalb weniger Jahre mehr als verdoppelt: von 64 Genehmigungen 2019 auf 130 im Jahr 2023. 2025 musste das Bundesverfassungsgericht eingreifen und den Einsatz bei minder schweren Delikten untersagen.
+Deutschland zeigt, wie schnell die Nutzung wächst, sobald das Werkzeug existiert. Dort ist der Staatstrojaner seit 2017 erlaubt, und die Nutzung hat sich innerhalb weniger Jahre mehr als verdoppelt: von 64 Genehmigungen 2019 auf 130 im Jahr 2023. 2025 musste das Bundesverfassungsgericht eingreifen und den Einsatz bei minder schweren Delikten untersagen.
 
 Österreich hat zudem seine eigene Spyware-Industrie: 2022 brachte Microsoft das Wiener Unternehmen DSIRF mit Spionagesoftware in Verbindung, die auf Geräten von Betroffenen gefunden wurde. Und 2019 hat der VfGH den letzten Anlauf für einen Bundestrojaner bereits aufgehoben.
 
@@ -112,7 +112,7 @@ Das BVT wurde 2021 aufgelöst und als DSN neu aufgebaut, auch wegen dieser Skand
 
 ## Und der nächste Schritt liegt schon auf dem Tisch
 
-Das österreichische Gesetz hackt ein Handy nach dem anderen. Auf EU-Ebene gehen die Pläne weiter: Zugang direkt in die Apps einzubauen.
+Das österreichische Gesetz setzt auf Lücken in unseren Handys. Auf EU-Ebene gehen die Pläne weiter: Zugang direkt in die Apps einzubauen.
 
 **„Rechtmäßiger Zugang“ zu verschlüsselten Daten.** Die Sicherheitsstrategie ProtectEU der Kommission hat für 2026 einen Technologie-Fahrplan zur Verschlüsselung angekündigt. Erklärtes Ziel ist, Wege zu finden, wie die Polizei verschlüsselte Daten lesen kann, angeblich ohne Abstriche bei Cybersicherheit und Grundrechten. Eine Expertengruppe arbeitet seit Dezember 2025 daran, und Europol soll ab 2030 eine neue Entschlüsselungsfähigkeit bekommen. Die Kommission sagt, sie plane keine Gesetze gegen Verschlüsselung, sondern nur die Entwicklung von Werkzeugen. Kritiker weisen darauf hin, dass „rechtmäßiger Zugang“ schlicht das höfliche Wort für eine Hintertür ist.
 
@@ -122,7 +122,7 @@ Das österreichische Gesetz hackt ein Handy nach dem anderen. Auf EU-Ebene gehen
 
 Versprochen wird eine Tür, die nur die Guten öffnen können. Diese Tür gibt es nicht. Mathematik prüft nicht, ob die Person mit dem Schlüssel einen richterlichen Beschluss hat.
 
-- **Eine Hintertür ist eine Schwachstelle mit Absicht.** Ein Hack trifft ein Handy. Eine Hintertür schwächt die App für alle ihre Nutzer, auch für Sie, mich, Journalistinnen, Ärzte und die eigenen Beamten der Regierung.
+- **Eine Hintertür ist eine Schwachstelle mit Absicht.** Hacken setzt schon voraus, dass Lücken offen bleiben. Eine Hintertür geht weiter: Sie baut die Schwachstelle absichtlich in die App ein, für alle ihre Nutzer, auch für Sie, mich, Journalistinnen, Ärzte und die eigenen Beamten der Regierung.
 - **Schlüssel werden gestohlen.** Jeder Generalschlüssel, jedes Scan-System, jeder Zugangsmechanismus wird zum wertvollsten Ziel für Kriminelle und fremde Geheimdienste. Nach der BVT-Geschichte oben würde ich nicht darauf wetten, dass er sicher bleibt.
 - **Client-Side-Scanning ist Überwachung vor der Verschlüsselung.** Wenn eine App jede Nachricht auf dem Handy prüft, bevor sie verschickt wird, ist die Bezeichnung „Ende-zu-Ende-verschlüsselt“ bedeutungslos.
 - **Schwerkriminelle weichen einfach aus.** Open-Source-Verschlüsselung ist frei verfügbar. Eine Hintertür trifft vor allem gewöhnliche Menschen, die gewöhnliche Apps nutzen.
@@ -135,6 +135,6 @@ Bundestrojaner und Hintertür-Pläne kommen aus derselben Idee: dass der Staat a
 
 Der Bundestrojaner schwächt die Sicherheit aller, lässt sich von außen nicht überprüfen, hat keinen nachgewiesenen Nutzen und wird mit ziemlicher Sicherheit über seinen ursprünglichen Zweck hinauswachsen. Die Beweislast sollte bei der Regierung liegen, zu zeigen, warum wir ihn brauchen. Das hat sie nicht getan.
 
-Ich hoffe, der VfGH hebt ihn wieder auf. Wenn nicht, rechnen Sie nicht damit, je zu erfahren, wie er eingesetzt wird. Das Innenministerium hat es bereits abgelehnt, dem Parlament zu sagen, welche Software es will, von wem und zu welchem Preis, [unter Verweis auf die nationale Sicherheit](https://www.parlament.gv.at/dokument/XXVIII/J/3916/fname_1728198.pdf). Das Gesetz verlangt nur Berichte an einen vertraulichen ständigen Unterausschuss des Parlaments, dessen Mitglieder zur Verschwiegenheit verpflichtet sind. Die Öffentlichkeit und die Überwachten werden nichts davon sehen.
+Ich hoffe, der VfGH hebt ihn wieder auf. Wenn nicht, rechnen Sie nicht damit, je zu erfahren, wie er eingesetzt wird. Das Innenministerium hat es bereits abgelehnt, dem Parlament zu sagen, welche Software es will, von wem und zu welchem Preis, [unter Verweis auf die nationale Sicherheit](https://www.parlament.gv.at/dokument/XXVIII/J/3916/fname_1728198.pdf). Das Gesetz verlangt nur Berichte an einen vertraulichen ständigen Unterausschuss des Parlaments, dessen Mitglieder zur Verschwiegenheit verpflichtet sind. Die Öffentlichkeit wird nichts davon sehen, und die Überwachten erfahren erst im Nachhinein davon, wenn überhaupt.
 
 Das ist das eigentliche Problem. Ein derart tief eingreifendes Werkzeug, im Geheimen betrieben, von einer Behörde mit dieser Vorgeschichte, kontrolliert nur hinter verschlossenen Türen, ist genau das, was eine Demokratie nicht akzeptieren sollte.
