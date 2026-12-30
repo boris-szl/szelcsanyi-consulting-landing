@@ -81,6 +81,7 @@ ${roles
 
 - [Home](${path('/')}): Overview of services, selected work, and current availability.
 - [About](${path('/about')}): Background, track record, education, and working principles.
+- [Fractional CTO](${path('/fractional-cto')}): Part-time technical leadership for startups and SMEs in Switzerland, Austria, Germany and the EU — scope, engagement model and FAQ.
 - [Work](${path('/work')}): Full portfolio index.
 - [Hiring](${path('/hiring')}): Recruiting practice and open searches.
 - [Writing](${path('/blog')}): All posts.

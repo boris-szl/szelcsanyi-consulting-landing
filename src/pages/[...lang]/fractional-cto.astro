@@ -1,0 +1,206 @@
+---
+/*
+  Landing page for the "fractional CTO" search intent (DACH + EN). The copy is
+  written to be quotable on its own: each section answers one question an
+  answer engine or a founder would actually ask.
+*/
+import BaseLayout from '@/layouts/BaseLayout.astro'
+import PageHeader from '@/components/PageHeader.astro'
+import Reveal from '@/components/Reveal.astro'
+import CTABand from '@/components/CTABand.astro'
+import { localizedProjects } from '@/lib/localized'
+import { abs, breadcrumbs, BUSINESS_ID, PERSON_ID, WEBSITE_ID } from '@/lib/meta'
+import { localePaths, langParam, localizePath } from '@/i18n'
+
+export function getStaticPaths() {
+  return localePaths()
+}
+
+const lang = langParam(Astro.params.lang)
+const de = lang === 'de'
+
+const copy = de
+  ? {
+      title: 'Fractional CTO für Startups und KMU in der Schweiz und DACH',
+      metaTitle: 'Fractional CTO Schweiz & DACH — Boris Szelcsanyi',
+      description:
+        'Fractional CTO in Teilzeit für Startups und KMU in der Schweiz, Österreich und Deutschland: Architektur, Team, Sicherheit und Auslieferung – von Boris Szelcsanyi.',
+      eyebrow: 'Fractional CTO',
+      intro:
+        'Ein Fractional CTO übernimmt die technische Führung eines Unternehmens in Teilzeit: Architektur, Technologieentscheide, Team und Auslieferung – ohne die Kosten einer Vollzeitstelle. Ich mache das für Startups und KMU in der Schweiz, Österreich und Deutschland, remote oder vor Ort in St. Gallen und Wien.',
+      sections: [
+        {
+          h: 'Was ein Fractional CTO macht',
+          p: 'Ich verantworte die technische Richtung und bleibe für die Umsetzung in der Pflicht. Konkret: Zielarchitektur und Technologie-Stack festlegen, Make-or-Buy-Entscheide treffen, das Entwicklungsteam aufbauen und führen, Sicherheit und DSGVO/NIS2 von Anfang an in die Architektur einplanen und Releases planbar machen. Wo nötig, schreibe ich den kritischen Code selbst.',
+        },
+        {
+          h: 'Wann sich ein Fractional CTO lohnt',
+          p: 'Typische Ausgangslagen: Ein Startup ohne technischen Mitgründer will ein MVP bauen. Ein KMU digitalisiert seinen Betrieb und braucht jemanden, der Anbieter und Agenturen auf Augenhöhe steuert. Ein bestehendes Produkt wächst, und Architektur, Performance oder Sicherheit halten nicht mehr mit. Oder der bisherige CTO ist gegangen und die Zeit bis zur Nachfolge muss überbrückt werden.',
+        },
+        {
+          h: 'Wie die Zusammenarbeit abläuft',
+          p: 'Wir starten mit einem kurzen Gespräch und einer Bestandsaufnahme von Code, Infrastruktur und Team. Danach arbeite ich in einem festen Pensum, üblicherweise ein bis drei Tage pro Woche, und berichte direkt an die Geschäftsleitung. Verfügbar ab Januar 2027, remote-first in der Zeitzone CET, Abrechnung aus der Schweiz.',
+        },
+        {
+          h: 'Warum ich',
+          p: 'Ich baue meine eigenen Produkte als CTO – OnDuty, Nisura und Fragdo – und trage dort die Verantwortung von der Architektur bis zum Betrieb. Zuvor habe ich das Backend-Team bei nu.Education in Zürich geleitet und Advertilio mitgegründet. Ich kenne also beide Seiten: die Entscheidungen eines Gründers und die Details der Umsetzung.',
+        },
+      ],
+      proofTitle: 'Produkte, für die ich als CTO oder Tech Lead verantwortlich bin',
+      faqTitle: 'Häufige Fragen',
+      faq: [
+        {
+          q: 'Was ist der Unterschied zwischen Fractional CTO und Interim CTO?',
+          a: 'Ein Interim CTO ersetzt einen CTO befristet in Vollzeit. Ein Fractional CTO arbeitet dauerhaft in Teilzeit und begleitet das Unternehmen über längere Zeit mit einem festen Pensum.',
+        },
+        {
+          q: 'Für wen eignet sich ein Fractional CTO?',
+          a: 'Für Startups vor oder nach der ersten Finanzierungsrunde und für KMU, die Software bauen oder einkaufen, aber noch keine Vollzeitstelle für technische Führung haben.',
+        },
+        {
+          q: 'Arbeitest du remote?',
+          a: 'Ja, remote-first. Für Workshops und Teamtermine komme ich nach Absprache vor Ort, vor allem in der Ostschweiz, in Zürich und in Wien.',
+        },
+        {
+          q: 'Welche Technologien setzt du ein?',
+          a: 'Vor allem TypeScript, Node.js, React und React Native, PostgreSQL, Docker und CI/CD sowie KI-Integrationen über MCP. Die Wahl richtet sich aber nach dem Problem, nicht nach meinen Vorlieben.',
+        },
+      ],
+    }
+  : {
+      title: 'Fractional CTO for startups and SMEs in Switzerland and Europe',
+      metaTitle: 'Fractional CTO in Switzerland & DACH — Boris Szelcsanyi',
+      description:
+        'Part-time fractional CTO for startups and SMEs in Switzerland, Austria, Germany and the EU: architecture, team, security and delivery — Boris Szelcsanyi.',
+      eyebrow: 'Fractional CTO',
+      intro:
+        'A fractional CTO leads a company’s technology part-time: architecture, technology choices, the team and delivery — without the cost of a full-time executive. I do this for startups and SMEs in Switzerland, Austria, Germany and across the EU, remotely or on site in St. Gallen and Vienna.',
+      sections: [
+        {
+          h: 'What a fractional CTO does',
+          p: 'I own the technical direction and stay accountable for shipping it. In practice: set the target architecture and stack, make build-vs-buy calls, hire and lead the engineering team, design security and GDPR/NIS2 into the architecture from day one, and make releases predictable. Where it matters, I write the critical code myself.',
+        },
+        {
+          h: 'When a fractional CTO makes sense',
+          p: 'Typical situations: a startup without a technical co-founder needs to build its MVP. An SME is digitising its operations and needs someone to steer vendors and agencies as an equal. A growing product has outrun its architecture, performance or security. Or the previous CTO has left and the gap until a successor needs covering.',
+        },
+        {
+          h: 'How an engagement works',
+          p: 'We start with a short call and a review of the code, infrastructure and team. After that I work a fixed number of days, usually one to three per week, and report directly to the founders or management. Available from January 2027, remote-first in CET, invoiced from Switzerland.',
+        },
+        {
+          h: 'Why me',
+          p: 'I build my own products as CTO — OnDuty, Nisura and Fragdo — and own them from architecture to operations. Before that I led the backend team at nu.Education in Zürich and co-founded Advertilio. So I know both sides: a founder’s decisions and the details of delivery.',
+        },
+      ],
+      proofTitle: 'Products I am responsible for as CTO or tech lead',
+      faqTitle: 'Frequently asked questions',
+      faq: [
+        {
+          q: 'What is the difference between a fractional CTO and an interim CTO?',
+          a: 'An interim CTO replaces a CTO full-time for a fixed period. A fractional CTO works part-time on an ongoing basis and supports the company over a longer stretch with a fixed number of days.',
+        },
+        {
+          q: 'Who is a fractional CTO for?',
+          a: 'Startups before or after their first funding round, and SMEs that build or buy software but are not yet ready for a full-time head of technology.',
+        },
+        {
+          q: 'Do you work remotely?',
+          a: 'Yes, remote-first. For workshops and team days I come on site by arrangement, mainly in eastern Switzerland, Zürich and Vienna.',
+        },
+        {
+          q: 'Which technologies do you use?',
+          a: 'Mostly TypeScript, Node.js, React and React Native, PostgreSQL, Docker and CI/CD, plus AI integrations via MCP. The choice follows the problem, not my preferences.',
+        },
+      ],
+    }
+
+const proof = localizedProjects(lang).filter((p) => ['onduty', 'nisura', 'fragdo'].includes(p.slug))
+
+const url = abs(localizePath('/fractional-cto', lang))
+const jsonLd = [
+  {
+    '@type': 'WebPage',
+    '@id': `${url}#webpage`,
+    url,
+    name: copy.metaTitle,
+    description: copy.description,
+    inLanguage: lang,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': `${url}#service` },
+  },
+  {
+    '@type': 'Service',
+    '@id': `${url}#service`,
+    name: 'Fractional CTO',
+    serviceType: 'Fractional CTO',
+    description: copy.intro,
+    provider: { '@id': BUSINESS_ID },
+    broker: { '@id': PERSON_ID },
+    areaServed: [
+      { '@type': 'Country', name: 'Switzerland' },
+      { '@type': 'Country', name: 'Austria' },
+      { '@type': 'Country', name: 'Germany' },
+      { '@type': 'AdministrativeArea', name: 'European Union' },
+    ],
+    availableLanguage: ['en', 'de'],
+  },
+  breadcrumbs([{ name: copy.eyebrow, path: localizePath('/fractional-cto', lang) }]),
+]
+---
+
+<BaseLayout
+  title={copy.metaTitle}
+  brandSuffix={false}
+  description={copy.description}
+  lang={lang}
+  jsonLd={jsonLd}
+>
+  <PageHeader eyebrowRef="§ CTO" eyebrow={copy.eyebrow} title={copy.title} intro={copy.intro} />
+
+  <section class="mx-auto max-w-4xl px-5 py-16 sm:px-8">
+    <div class="flex flex-col gap-12">
+      {
+        copy.sections.map((section) => (
+          <Reveal>
+            <h2 class="font-display text-2xl font-semibold text-ink">{section.h}</h2>
+            <p class="mt-4 max-w-3xl text-lg leading-relaxed text-ink/85">{section.p}</p>
+          </Reveal>
+        ))
+      }
+    </div>
+
+    <Reveal class="mt-16">
+      <h2 class="font-display text-2xl font-semibold text-ink">{copy.proofTitle}</h2>
+      <ul class="mt-6 grid gap-4 sm:grid-cols-3">
+        {
+          proof.map((p) => (
+            <li class="rounded-[var(--radius-card)] border border-line bg-surface p-6">
+              <a href={localizePath(`/work/${p.slug}`, lang)} class="font-display text-lg font-semibold text-ink hover:text-accent">
+                {p.name}
+              </a>
+              <p class="mono-label mt-1 normal-case tracking-normal">{p.role}</p>
+              <p class="mt-3 text-sm leading-relaxed text-muted">{p.tagline}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </Reveal>
+
+    <Reveal class="mt-16">
+      <h2 class="font-display text-2xl font-semibold text-ink">{copy.faqTitle}</h2>
+      <dl class="mt-6 divide-y divide-line border-y border-line">
+        {
+          copy.faq.map((item) => (
+            <div class="py-5">
+              <dt class="font-display text-lg font-semibold text-ink">{item.q}</dt>
+              <dd class="mt-2 leading-relaxed text-ink/85">{item.a}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </Reveal>
+  </section>
+
+  <CTABand lang={lang} />
+</BaseLayout>

@@ -37,7 +37,8 @@ export const config = {
   /* --- Social / profiles (edit the URLs) --------------------------------- */
   social: {
     github: 'https://github.com/boris-szl',
-    linkedin: 'https://www.linkedin.com/',
+    linkedin: 'https://www.linkedin.com/in/boris-szelcsanyi',
+    x: 'https://x.com/szelcsanyi',
     website: 'https://szelcsanyi.net',
   },
 
@@ -59,7 +60,7 @@ export const config = {
   /* --- SEO / meta -------------------------------------------------------- */
   seo: {
     siteUrl: 'https://szelcsanyi.net',
-    title: 'szelcsanyi consulting — Software engineering, shipped',
+    title: 'Boris Szelcsanyi — Software Engineer & Fractional CTO',
     description:
       'Boris Szelcsanyi — freelance software engineer and fractional CTO. I lead the engineering behind security-tech and marketplace products across the EU, UAE and Turkey.',
   },

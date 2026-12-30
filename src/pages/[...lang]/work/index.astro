@@ -62,7 +62,7 @@ const jsonLd = [
 ]
 ---
 
-<BaseLayout title={s.nav.work} description={description} lang={lang} jsonLd={jsonLd}>
+<BaseLayout title={lang === 'de' ? 'Projekte: OnDuty, Nisura, Fragdo und mehr' : 'Work: OnDuty, Nisura, Fragdo and more'} description={description} lang={lang} jsonLd={jsonLd}>
   <PageHeader
     eyebrowRef="§ WORK"
     eyebrow={s.work.eyebrow}
@@ -83,6 +83,7 @@ const jsonLd = [
                 <div class="mb-7">
                   <TiltedCard
                     client:visible
+                    eager={i === 0}
                     imageSrc={previews[project.slug]!.src}
                     imageNaturalWidth={Number(previews[project.slug]!.attributes.width)}
                     imageNaturalHeight={Number(previews[project.slug]!.attributes.height)}

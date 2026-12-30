@@ -42,8 +42,13 @@ export function personNode(): Node {
       { '@type': 'CollegeOrUniversity', name: 'TU Wien' },
     ],
     knowsAbout: [
+      'Fractional CTO',
       'Software architecture',
       'Backend engineering',
+      'TypeScript',
+      'Node.js',
+      'Model Context Protocol (MCP)',
+      'Observability',
       'React Native',
       'Mobile app development',
       'Cyber risk quantification',
@@ -54,7 +59,7 @@ export function personNode(): Node {
       'Legacy system maintenance',
       'DevOps',
     ],
-    sameAs: [config.social.github, config.social.linkedin].filter(
+    sameAs: [config.social.linkedin, config.social.github, config.social.x].filter(
       (url) => url && !PLACEHOLDER_PROFILES.has(url),
     ),
   }

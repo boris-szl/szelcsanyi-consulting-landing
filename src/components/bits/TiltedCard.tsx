@@ -30,6 +30,8 @@ export interface TiltedCardProps {
   imageNaturalWidth?: number;
   imageNaturalHeight?: number;
   altText?: string;
+  /** Load the image eagerly: set on the first card, which is often the LCP element. */
+  eager?: boolean;
   captionText?: string;
   containerHeight?: number | string;
   containerWidth?: number | string;
@@ -188,7 +190,8 @@ const TiltedCard = ({
   introDelay = 0,
   onClick,
   className = '',
-  style
+  style,
+  eager = false
 }: TiltedCardProps) => {
   const figureRef = useRef<HTMLElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
@@ -630,7 +633,7 @@ const TiltedCard = ({
               alt={altText}
               width={imageNaturalWidth}
               height={imageNaturalHeight}
-              loading="lazy"
+              loading={eager ? 'eager' : 'lazy'}
               decoding="async"
               draggable={false}
               style={
