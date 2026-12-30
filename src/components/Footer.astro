@@ -4,6 +4,7 @@ import { site } from '@/lib/site'
 import StatusBadge from '@/components/StatusBadge.astro'
 import Wordmark from '@/components/Wordmark.astro'
 import LanguageSwitcher from '@/components/LanguageSwitcher.astro'
+import { solutions } from '@/lib/solutions'
 import { localizePath, t, type Locale } from '@/i18n'
 
 interface Props {
@@ -21,13 +22,6 @@ const nav = [
   { label: strings.nav.blog, to: '/blog' },
   { label: strings.nav.contact, to: '/contact' },
   { label: strings.references.eyebrow, to: '/references' },
-  { label: 'Fractional CTO', to: '/fractional-cto' },
-  { label: lang === 'de' ? 'MVP-Entwicklung' : 'MVP development', to: '/mvp-development' },
-  { label: lang === 'de' ? 'KI-Beratung' : 'AI consulting', to: '/ai-consulting' },
-  { label: lang === 'de' ? 'MCP-Server' : 'MCP servers', to: '/mcp-server-development' },
-  { label: lang === 'de' ? 'RAG-Entwicklung' : 'RAG development', to: '/rag-development' },
-  { label: lang === 'de' ? 'NIS2-Beratung' : 'NIS2 consulting', to: '/nis2' },
-  { label: lang === 'de' ? 'KI-Agenten-Sicherheit' : 'AI agent security', to: '/ai-agent-security' },
 ]
 const href = (to: string) => localizePath(to, lang)
 
@@ -36,7 +30,7 @@ const year = new Date().getFullYear()
 
 <footer class="border-t border-line bg-surface">
   <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-    <div class="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1.2fr_1fr_1fr]">
       <div>
         <Wordmark class="text-xl" />
         <p class="mt-4 max-w-xs text-sm leading-relaxed text-muted">
@@ -49,6 +43,21 @@ const year = new Date().getFullYear()
           <StatusBadge lang={lang} />
           <LanguageSwitcher lang={lang} path={path} alternates={alternates} />
         </div>
+      </div>
+
+      <div>
+        <p class="mono-label">{strings.nav.solutions}</p>
+        <ul class="mt-4 flex flex-col gap-2.5">
+          {
+            solutions.map((s) => (
+              <li>
+                <a href={href(s.to)} class="text-sm text-muted transition-colors hover:text-ink">
+                  {s.label[lang]}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
       </div>
 
       <div>

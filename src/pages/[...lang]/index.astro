@@ -1,4 +1,5 @@
 ---
+import { solutionLabel } from '@/lib/solutions'
 import {
   ArrowRight,
   ArrowUpRight,
@@ -64,15 +65,6 @@ const specRows: [string, string][] = [
 const latest = (await postsIn(lang)).slice(0, 2)
 
 /* Link text for the service cards' landing-page links. */
-const landingLabels: Record<string, Record<'en' | 'de', string>> = {
-  '/fractional-cto': { en: 'Fractional CTO', de: 'Fractional CTO' },
-  '/mvp-development': { en: 'MVP development', de: 'MVP-Entwicklung' },
-  '/rag-development': { en: 'RAG development & consulting', de: 'RAG-Entwicklung & Beratung' },
-  '/nis2': { en: 'NIS2 consulting & implementation', de: 'NIS2-Beratung & Umsetzung' },
-  '/ai-agent-security': { en: 'AI agent security', de: 'Sicherheit für KI-Agenten' },
-  '/ai-consulting': { en: 'AI consulting & AI agents', de: 'KI-Beratung & KI-Agenten' },
-  '/mcp-server-development': { en: 'MCP server development', de: 'MCP-Server-Entwicklung' },
-}
 
 const featured = ['fragdo', 'nisura', 'onduty'].map(
   (slug) => projects.find((p) => p.slug === slug)!,
@@ -245,7 +237,7 @@ const jsonLd = [
                           href={localizePath(to, lang)}
                           class="inline-flex items-center gap-1 text-sm font-medium text-ink underline-offset-4 hover:text-accent hover:underline"
                         >
-                          {landingLabels[to]?.[lang] ?? to}
+                          {solutionLabel(to, lang)}
                           <ArrowRight class="size-3.5" />
                         </a>
                       </li>

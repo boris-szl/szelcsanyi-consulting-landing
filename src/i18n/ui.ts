@@ -8,6 +8,7 @@
 
 const en = {
     nav: {
+      solutions: 'Solutions',
       work: 'Work',
       about: 'About',
       hiring: 'Hiring',
@@ -198,6 +199,7 @@ export const ui: Record<'en' | 'de', UI> = {
   en,
   de: {
     nav: {
+      solutions: 'Lösungen',
       work: 'Projekte',
       about: 'Über mich',
       hiring: 'Stellen',
