@@ -37,6 +37,7 @@ const facts: [string, string][] = [
   [s.work.facts.domain, project.domain],
 ]
 
+const FOUNDED = new Set(['onduty', 'nisura'])
 const url = abs(localizePath(`/work/${project.slug}`, lang))
 const jsonLd = [
   {
@@ -53,6 +54,11 @@ const jsonLd = [
     inLanguage: lang,
     ...(project.url ? { sameAs: [project.url] } : {}),
   },
+  /* Ventures Boris founded: name the company as an Organization with him as
+     founder, so search and answer engines link the person to the company. */
+  ...(FOUNDED.has(project.slug) && project.url
+    ? [{ '@type': 'Organization', '@id': `${project.url}#org`, name: project.name, url: project.url, founder: { '@id': PERSON_ID } }]
+    : []),
   breadcrumbs([
     { name: s.nav.work, path: localizePath('/work', lang) },
     { name: project.name, path: localizePath(`/work/${project.slug}`, lang) },

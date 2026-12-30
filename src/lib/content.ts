@@ -14,6 +14,8 @@ export interface Service {
   summary: string
   detail: string
   icon: IconName
+  /** Dedicated landing page for this service, if there is one. */
+  landing?: string
 }
 
 export const services: Service[] = [
@@ -24,6 +26,7 @@ export const services: Service[] = [
     detail:
       'From zero-to-one product architecture to team and hiring decisions. I set the technical direction for early-stage companies and stay accountable for shipping it — as a founder does, not a contractor passing through.',
     icon: 'Boxes',
+    landing: '/fractional-cto',
   },
   {
     ref: 'S-02',
@@ -32,6 +35,7 @@ export const services: Service[] = [
     detail:
       'Domain modelling, APIs, real-time location and scheduling, and data pipelines built for the failure modes. TypeScript, Node, Postgres, and event-driven services — GDPR-aware and EU-hosted when it matters.',
     icon: 'Server',
+    landing: '/mvp-development',
   },
   {
     ref: 'S-03',

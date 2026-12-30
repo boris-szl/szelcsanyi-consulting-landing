@@ -226,6 +226,17 @@ const jsonLd = [
                 <h3 class="mt-6 text-xl text-ink">{service.title}</h3>
                 <p class="mt-1 text-sm font-medium text-accent">{service.summary}</p>
                 <p class="mt-3 text-sm leading-relaxed text-muted">{service.detail}</p>
+                {service.landing && (
+                  <a
+                    href={localizePath(service.landing, lang)}
+                    class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-ink underline-offset-4 hover:text-accent hover:underline"
+                  >
+                    {service.landing === '/fractional-cto'
+                      ? lang === 'de' ? 'Mehr zum Fractional CTO' : 'More on fractional CTO work'
+                      : lang === 'de' ? 'Mehr zur MVP-Entwicklung' : 'More on MVP development'}
+                    <ArrowRight class="size-3.5" />
+                  </a>
+                )}
               </SpotlightCard>
             </Reveal>
           )

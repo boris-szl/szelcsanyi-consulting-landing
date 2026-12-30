@@ -1,0 +1,118 @@
+---
+/* Landing page for the "MVP development" search intent (DACH + EN). */
+import ServiceLanding from '@/components/ServiceLanding.astro'
+import type { LandingCopy } from '@/lib/landing'
+import { localePaths, langParam } from '@/i18n'
+
+export function getStaticPaths() {
+  return localePaths()
+}
+
+const lang = langParam(Astro.params.lang)
+
+const copy: LandingCopy =
+  lang === 'de'
+    ? {
+        title: 'MVP-Entwicklung: vom Konzept zum ersten zahlenden Kunden',
+        metaTitle: 'MVP-Entwicklung für Startups & KMU — Boris Szelcsanyi',
+        description:
+          'MVP-Entwicklung für Startups und KMU in der Schweiz und DACH: Konzept, Architektur, Web- und Mobile-App aus einer Hand – live in Wochen, nicht in Monaten.',
+        eyebrow: 'MVP-Entwicklung',
+        intro:
+          'Ein MVP (Minimum Viable Product) ist die kleinste Version eines Produkts, mit der sich prüfen lässt, ob Kunden es wirklich wollen. Ich entwickle MVPs für Startups und KMU – Konzept, Architektur, Backend, Web- und Mobile-App aus einer Hand – so gebaut, dass daraus später ein echtes Produkt werden kann.',
+        sections: [
+          {
+            h: 'Was zu einem MVP gehört',
+            p: 'Ein klar abgegrenzter Kernnutzen statt einer langen Feature-Liste, ein Datenmodell, das das Wachstum übersteht, Anmeldung und Rechte, ein sauberer Deploy-Prozess sowie Monitoring vom ersten Tag an. Was für den ersten Test nicht nötig ist, bleibt bewusst draussen und kommt auf die Roadmap.',
+          },
+          {
+            h: 'So läuft die Entwicklung ab',
+            p: 'Zuerst klären wir in einem Workshop, welche Annahme das MVP beweisen soll und wer der erste Nutzer ist. Daraus entstehen Umfang, Architektur und ein Zeitplan. Danach baue ich in kurzen Zyklen mit lauffähigen Zwischenständen, die Sie jederzeit selbst ausprobieren können. Nach dem Launch werten wir die echte Nutzung aus und entscheiden, was als Nächstes kommt.',
+          },
+          {
+            h: 'Technologie',
+            p: 'In der Regel TypeScript mit Node.js im Backend, PostgreSQL als Datenbank, React für das Web und React Native mit Expo für iOS und Android aus einer Codebasis. KI-Funktionen binde ich über die Modelle der grossen Anbieter und über MCP an. Gehostet wird auf Wunsch in der EU oder der Schweiz, DSGVO-konform.',
+          },
+          {
+            h: 'Warum mit mir',
+            p: 'Ich habe die MVPs meiner eigenen Produkte selbst konzipiert und gebaut: Fragdo ist seit Oktober 2026 live, Linkhaunt ist im Aufbau, und für BookSecurity habe ich den mobilen Prototyp entwickelt. Sie arbeiten direkt mit der Person, die den Code schreibt und die Architektur verantwortet – ohne Agentur dazwischen.',
+          },
+        ],
+        proofTitle: 'MVPs und Produkte, die ich gebaut habe',
+        faqTitle: 'Häufige Fragen',
+        faq: [
+          {
+            q: 'Wie lange dauert die Entwicklung eines MVP?',
+            a: 'Das hängt vom Umfang ab. Ein fokussiertes MVP mit einem klaren Kernnutzen ist meist in einigen Wochen bis wenigen Monaten live. Den Zeitplan legen wir nach dem ersten Workshop verbindlich fest.',
+          },
+          {
+            q: 'Wem gehört der Code?',
+            a: 'Ihnen. Code, Infrastruktur und Zugänge liegen in Ihren Konten, dokumentiert, sodass ein eigenes Team oder ein anderer Entwickler übernehmen kann.',
+          },
+          {
+            q: 'Was passiert nach dem MVP?',
+            a: 'Ich kann das Produkt als Fractional CTO weiterführen, ein Team aufbauen helfen oder es sauber an Ihr Team übergeben.',
+          },
+          {
+            q: 'Baust du auch Mobile-Apps?',
+            a: 'Ja, mit React Native und Expo für iOS und Android aus einer Codebasis, inklusive Veröffentlichung in den App Stores.',
+          },
+        ],
+      }
+    : {
+        title: 'MVP development: from concept to first paying customer',
+        metaTitle: 'MVP Development for Startups & SMEs — Boris Szelcsanyi',
+        description:
+          'MVP development for startups and SMEs in Switzerland, DACH and the EU: concept, architecture, web and mobile app from one engineer — live in weeks, not months.',
+        eyebrow: 'MVP development',
+        intro:
+          'An MVP (minimum viable product) is the smallest version of a product that tests whether customers actually want it. I build MVPs for startups and SMEs — concept, architecture, backend, web and mobile app from one engineer — built so it can grow into the real product later.',
+        sections: [
+          {
+            h: 'What goes into an MVP',
+            p: 'One clearly scoped core benefit instead of a long feature list, a data model that survives growth, sign-in and permissions, a clean deployment process, and monitoring from day one. Anything the first test does not need stays out on purpose and goes on the roadmap.',
+          },
+          {
+            h: 'How the build works',
+            p: 'We start with a workshop to pin down which assumption the MVP has to prove and who the first user is. That gives us the scope, the architecture and a timeline. Then I build in short cycles with working builds you can try yourself at any point. After launch we look at real usage and decide what comes next.',
+          },
+          {
+            h: 'Technology',
+            p: 'Usually TypeScript and Node.js on the backend, PostgreSQL as the database, React for the web and React Native with Expo for iOS and Android from one codebase. AI features connect through the major model providers and MCP. Hosting in the EU or Switzerland, GDPR-compliant, on request.',
+          },
+          {
+            h: 'Why work with me',
+            p: 'I designed and built the MVPs of my own products: Fragdo has been live since October 2026, Linkhaunt is in development, and I built the mobile prototype for BookSecurity. You work directly with the person who writes the code and owns the architecture — no agency in between.',
+          },
+        ],
+        proofTitle: 'MVPs and products I have built',
+        faqTitle: 'Frequently asked questions',
+        faq: [
+          {
+            q: 'How long does it take to build an MVP?',
+            a: 'It depends on the scope. A focused MVP with one clear core benefit is usually live within a few weeks to a few months. We fix the timeline after the first workshop.',
+          },
+          {
+            q: 'Who owns the code?',
+            a: 'You do. Code, infrastructure and accounts sit in your accounts, documented, so your own team or another developer can take over.',
+          },
+          {
+            q: 'What happens after the MVP?',
+            a: 'I can keep leading the product as a fractional CTO, help you build a team, or hand it over cleanly to your team.',
+          },
+          {
+            q: 'Do you build mobile apps too?',
+            a: 'Yes, with React Native and Expo for iOS and Android from one codebase, including publishing to the app stores.',
+          },
+        ],
+      }
+---
+
+<ServiceLanding
+  lang={lang}
+  path="/mvp-development"
+  eyebrowRef="§ MVP"
+  serviceName="MVP development"
+  proofSlugs={['fragdo', 'booksecurity', 'yukbul']}
+  copy={copy}
+/>

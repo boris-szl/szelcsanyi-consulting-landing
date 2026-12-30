@@ -58,7 +58,7 @@ const en = {
       heroLead: 'Software engineering,',
       heroAccent: 'actually shipped',
       heroBody:
-        'I’m a freelance engineer and fractional CTO. I’ve founded and led the engineering — web, backend, and React Native mobile — behind security-tech and marketplace products across the EU, the UAE, and Turkey, and I leave teams with systems they can run without me.',
+        'I’m Boris Szelcsanyi, a freelance software engineer and fractional CTO based in St. Gallen and Vienna. I’ve founded and led the engineering — web, backend, and React Native mobile — behind security-tech and marketplace products across the EU, the UAE, and Turkey, and I leave teams with systems they can run without me.',
       startProject: 'Start a project',
       seeWork: 'See the work',
       specRows: [
@@ -248,7 +248,7 @@ export const ui: Record<'en' | 'de', UI> = {
       heroLead: 'Software, die',
       heroAccent: 'wirklich läuft',
       heroBody:
-        'Ich bin freiberuflicher Entwickler und Fractional CTO. Ich habe die Technik hinter Security- und Marktplatz-Produkten in der EU, den VAE und der Türkei aufgebaut und verantwortet — Web, Backend und React-Native-Apps. Und ich hinterlasse Teams Systeme, die sie ohne mich betreiben können.',
+        'Ich bin Boris Szelcsanyi, freiberuflicher Softwareentwickler und Fractional CTO in St. Gallen und Wien. Ich habe die Technik hinter Security- und Marktplatz-Produkten in der EU, den VAE und der Türkei aufgebaut und verantwortet — Web, Backend und React-Native-Apps. Und ich hinterlasse Teams Systeme, die sie ohne mich betreiben können.',
       startProject: 'Projekt starten',
       seeWork: 'Projekte ansehen',
       specRows: [
