@@ -1,0 +1,119 @@
+---
+/* Landing page for NIS2 consulting and implementation (DACH + EN). */
+import ServiceLanding from '@/components/ServiceLanding.astro'
+import type { LandingCopy } from '@/lib/landing'
+import { localePaths, langParam } from '@/i18n'
+
+export function getStaticPaths() {
+  return localePaths()
+}
+
+const lang = langParam(Astro.params.lang)
+
+const copy: LandingCopy =
+  lang === 'de'
+    ? {
+        title: 'NIS2-Beratung und Umsetzung für Unternehmen in Österreich, Deutschland und der Schweiz',
+        metaTitle: 'NIS2-Beratung & Umsetzung — Boris Szelcsanyi',
+        description:
+          'NIS2-Beratung und technische Umsetzung: Betroffenheit prüfen, Risiken in Euro bewerten, Maßnahmen nach Art. 21 und Meldeprozesse aufbauen – für KMU in DACH.',
+        eyebrow: 'NIS2',
+        intro:
+          'Die NIS2-Richtlinie (EU 2022/2555) verpflichtet deutlich mehr Unternehmen als bisher zu Cybersicherheits-Risikomanagement, Meldepflichten bei Vorfällen und einer persönlichen Verantwortung der Geschäftsleitung. Ich berate Unternehmen in Österreich, Deutschland und der Schweiz bei der Umsetzung – mit dem Blick eines Entwicklers, der die Maßnahmen auch technisch umsetzen kann.',
+        sections: [
+          {
+            h: 'Wer von NIS2 betroffen ist',
+            p: 'Betroffen sind mittlere und große Unternehmen in 18 Sektoren, von Energie, Verkehr und Gesundheit über digitale Infrastruktur und IT-Dienstleister bis zu Produktion, Lebensmitteln und Abfallwirtschaft. Dazu kommen Zulieferer, deren Kunden NIS2 erfüllen müssen und die Anforderungen vertraglich weitergeben. Schweizer Unternehmen sind betroffen, wenn sie solche Dienste in der EU erbringen.',
+          },
+          {
+            h: 'Was NIS2 konkret verlangt',
+            p: 'Risikomanagement-Maßnahmen nach Art. 21, darunter Risikoanalyse, Umgang mit Vorfällen, Backup und Notfallplanung, Sicherheit in der Lieferkette, sichere Entwicklung, Zugriffskontrolle, Multi-Faktor-Authentifizierung und Verschlüsselung. Meldepflichten nach Art. 23: Frühwarnung innerhalb von 24 Stunden, Meldung nach 72 Stunden, Abschlussbericht nach einem Monat. Und nach Art. 20 muss die Geschäftsleitung die Maßnahmen billigen, überwachen und sich schulen lassen.',
+          },
+          {
+            h: 'Wie ich bei der Umsetzung unterstütze',
+            p: 'Zuerst prüfen wir, ob und wie Ihr Unternehmen betroffen ist. Danach folgt eine Gap-Analyse gegen Art. 21, eine Bewertung der externen Angriffsfläche und eine Priorisierung nach finanziellem Risiko statt nach Ampelfarben. Anschließend setze ich die technischen Maßnahmen um oder begleite Ihr Team dabei: Zugriffskontrolle und MFA, Logging und Monitoring, Backup-Konzept, Meldeprozess und Dokumentation für die Behörde.',
+          },
+          {
+            h: 'Warum ich',
+            p: 'Ich habe mit Nisura eine Plattform gebaut, die die externe Angriffsfläche eines Unternehmens erfasst, Schwachstellen mit aktueller Threat Intelligence bewertet und daraus das finanzielle Risiko und die NIS2-Haftung ableitet. Dazu kommt Praxis aus echten Vorfällen: forensische Analyse nach einem WordPress-Zero-Day und die Abwehr eines DoS-Angriffs, beides als Post-Mortem dokumentiert.',
+          },
+        ],
+        proofTitle: 'Projekte mit Sicherheitsschwerpunkt',
+        faqTitle: 'Häufige Fragen',
+        faq: [
+          {
+            q: 'Welche Strafen drohen bei Verstößen gegen NIS2?',
+            a: 'Die Richtlinie sieht für wesentliche Einrichtungen Bußgelder von bis zu 10 Mio. Euro oder 2 % des weltweiten Jahresumsatzes vor, für wichtige Einrichtungen bis zu 7 Mio. Euro oder 1,4 %. Dazu kommt die persönliche Verantwortung der Geschäftsleitung.',
+          },
+          {
+            q: 'Gilt NIS2 auch in der Schweiz?',
+            a: 'Nicht direkt, die Schweiz ist kein EU-Mitglied. Schweizer Unternehmen fallen aber darunter, wenn sie betroffene Dienste in der EU anbieten, und als Zulieferer werden die Anforderungen oft vertraglich weitergegeben. Für kritische Infrastrukturen gilt in der Schweiz zudem eine eigene Meldepflicht für Cyberangriffe.',
+          },
+          {
+            q: 'Ist NIS2 dasselbe wie ISO 27001?',
+            a: 'Nein. ISO 27001 ist ein freiwilliger Standard für ein Managementsystem, NIS2 ist eine gesetzliche Pflicht. Eine bestehende ISO-27001-Zertifizierung deckt aber einen großen Teil der Anforderungen ab und ist eine gute Grundlage.',
+          },
+          {
+            q: 'Machst du auch die technische Umsetzung?',
+            a: 'Ja. Das ist der Unterschied zu einer reinen Compliance-Beratung: Ich setze Maßnahmen wie MFA, Logging, Monitoring, Backups und sichere Entwicklungsprozesse selbst um oder baue sie gemeinsam mit Ihrem Team auf.',
+          },
+        ],
+      }
+    : {
+        title: 'NIS2 consulting and implementation for companies in Austria, Germany and Switzerland',
+        metaTitle: 'NIS2 Consulting & Implementation — Boris Szelcsanyi',
+        description:
+          'NIS2 consulting and hands-on implementation: scope check, cyber risk in euros, Art. 21 measures and incident reporting, for SMEs in Austria, Germany and Switzerland.',
+        eyebrow: 'NIS2',
+        intro:
+          'The NIS2 Directive (EU 2022/2555) obliges far more companies than before to run cybersecurity risk management, report incidents, and make management personally accountable. I help companies in Austria, Germany and Switzerland implement it — as an engineer who can also put the measures in place technically.',
+        sections: [
+          {
+            h: 'Who NIS2 applies to',
+            p: 'Medium and large companies in 18 sectors, from energy, transport and health through digital infrastructure and IT service providers to manufacturing, food and waste management. On top come suppliers whose customers must comply and pass the requirements down by contract. Swiss companies are in scope when they provide such services in the EU.',
+          },
+          {
+            h: 'What NIS2 actually requires',
+            p: 'Risk-management measures under Art. 21, including risk analysis, incident handling, backup and business continuity, supply-chain security, secure development, access control, multi-factor authentication and encryption. Reporting duties under Art. 23: an early warning within 24 hours, a notification after 72 hours, a final report after one month. And under Art. 20, management must approve and oversee the measures and take training.',
+          },
+          {
+            h: 'How I help with implementation',
+            p: 'First we check whether and how your company is in scope. Then comes a gap analysis against Art. 21, an assessment of the external attack surface, and prioritisation by financial risk rather than traffic-light colours. After that I implement the technical measures or guide your team through them: access control and MFA, logging and monitoring, a backup concept, the reporting process, and documentation for the authority.',
+          },
+          {
+            h: 'Why me',
+            p: 'With Nisura I built a platform that maps a company’s external attack surface, scores vulnerabilities against live threat intelligence, and derives financial exposure and NIS2 liability from it. Add to that hands-on incident work: forensic analysis after a WordPress zero-day and mitigating a DoS attack, both written up as post-mortems.',
+          },
+        ],
+        proofTitle: 'Security-focused projects',
+        faqTitle: 'Frequently asked questions',
+        faq: [
+          {
+            q: 'What are the penalties for breaching NIS2?',
+            a: 'The directive sets fines of up to €10 million or 2% of global annual turnover for essential entities, and up to €7 million or 1.4% for important entities. On top of that, management is personally accountable.',
+          },
+          {
+            q: 'Does NIS2 apply in Switzerland?',
+            a: 'Not directly, as Switzerland is not an EU member. But Swiss companies are in scope when they offer covered services in the EU, and as suppliers the requirements are often passed down by contract. Switzerland also has its own cyberattack reporting duty for critical infrastructure.',
+          },
+          {
+            q: 'Is NIS2 the same as ISO 27001?',
+            a: 'No. ISO 27001 is a voluntary management-system standard; NIS2 is a legal obligation. An existing ISO 27001 certification does cover a large share of the requirements and is a good foundation.',
+          },
+          {
+            q: 'Do you also do the technical implementation?',
+            a: 'Yes. That is the difference from pure compliance consulting: I implement measures such as MFA, logging, monitoring, backups and secure development processes myself, or build them together with your team.',
+          },
+        ],
+      }
+---
+
+<ServiceLanding
+  lang={lang}
+  path="/nis2"
+  eyebrowRef="§ NIS2"
+  serviceName="NIS2 consulting and implementation"
+  proofSlugs={['nisura', 'psm-austria', 'onduty']}
+  relatedPosts={['pricing-cyber-risk-in-euros', 'wordpress-zero-day-post-mortem', 'anatomy-of-a-dos-attack']}
+  copy={copy}
+/>

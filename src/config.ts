@@ -62,7 +62,7 @@ export const config = {
     siteUrl: 'https://szelcsanyi.net',
     title: 'Boris Szelcsanyi — Software Engineer & Fractional CTO',
     description:
-      'Boris Szelcsanyi — freelance software engineer and fractional CTO. I lead the engineering behind security-tech and marketplace products across the EU, UAE and Turkey.',
+      'Boris Szelcsanyi — freelance software engineer and fractional CTO, specialised in cybersecurity: NIS2 and AI agent security. Based in St. Gallen and Vienna.',
   },
 } as const
 

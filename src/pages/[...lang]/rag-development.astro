@@ -1,0 +1,119 @@
+---
+/* Landing page for RAG development and RAG consulting (DACH + EN). */
+import ServiceLanding from '@/components/ServiceLanding.astro'
+import type { LandingCopy } from '@/lib/landing'
+import { localePaths, langParam } from '@/i18n'
+
+export function getStaticPaths() {
+  return localePaths()
+}
+
+const lang = langParam(Astro.params.lang)
+
+const copy: LandingCopy =
+  lang === 'de'
+    ? {
+        title: 'RAG-Entwicklung und RAG-Beratung: KI, die aus Ihren eigenen Daten antwortet',
+        metaTitle: 'RAG-Entwicklung & RAG-Beratung — Boris Szelcsanyi',
+        description:
+          'RAG-Systeme und KI-Chatbots mit Ihren eigenen Dokumenten: Entwicklung und Beratung für Unternehmen in der Schweiz und DACH, mit Quellenangabe und DSGVO-konform.',
+        eyebrow: 'RAG-Entwicklung',
+        intro:
+          'RAG (Retrieval-Augmented Generation) verbindet ein Sprachmodell mit Ihren eigenen Dokumenten: Das System sucht zuerst die passenden Stellen in Handbüchern, PDFs oder Datenbanken und lässt das Modell erst dann antworten, mit Quellenangabe. Ich entwickle RAG-Systeme und KI-Chatbots für Unternehmen und berate Teams, die selbst eines bauen oder ein bestehendes verbessern wollen.',
+        sections: [
+          {
+            h: 'Wofür sich ein RAG-System eignet',
+            p: 'Überall dort, wo Wissen in vielen Dokumenten verteilt ist und Mitarbeitende oder Kunden schnell eine verlässliche Antwort brauchen: interne Wissensdatenbanken, Handbücher und Richtlinien, Produkt- und Supportwissen, Verträge und technische Dokumentation. Anders als ein allgemeiner Chatbot antwortet ein RAG-System aus Ihren Unterlagen und zeigt, woher die Antwort stammt.',
+          },
+          {
+            h: 'RAG-Entwicklung: was ich baue',
+            p: 'Die ganze Kette: Import und Aufbereitung der Dokumente, Zerlegung in sinnvolle Abschnitte, Embeddings und Vektorsuche, oft kombiniert mit klassischer Volltextsuche, die Antwortgenerierung mit Quellenangabe, Zugriffsrechte, damit niemand Antworten aus Dokumenten erhält, die er nicht sehen darf, sowie eine Oberfläche als Web-App, Chat oder Schnittstelle. Auf Wunsch binde ich das System über MCP an bestehende KI-Assistenten an.',
+          },
+          {
+            h: 'RAG-Beratung: wenn Sie selbst bauen',
+            p: 'Für Teams, die ein RAG-System planen oder schon eines haben, das nicht gut genug antwortet: Architektur-Review, Auswahl von Modell, Vektordatenbank und Hosting, Strategie für die Aufbereitung der Dokumente, Testfragen und Messgrößen für die Antwortqualität sowie Datenschutz nach DSGVO. Ergebnis ist ein konkreter Plan mit Prioritäten, den Ihr Team umsetzen kann.',
+          },
+          {
+            h: 'Erfahrung aus dem eigenen Produkt',
+            p: 'Fragdo, ein KI-Assistent für Franchise- und Systemgastronomie, ist genau so ein System: Filialen fragen nach Rezepturen, HACCP und Kennzahlen und erhalten die Antwort aus den Dokumenten des Systems, jede mit Quelle. Konzept, Architektur und MVP habe ich als Tech Lead verantwortet; es ist seit Oktober 2026 live.',
+          },
+        ],
+        proofTitle: 'RAG im Einsatz',
+        faqTitle: 'Häufige Fragen',
+        faq: [
+          {
+            q: 'Was ist der Unterschied zwischen RAG und Fine-Tuning?',
+            a: 'Fine-Tuning verändert das Modell selbst. RAG lässt das Modell unverändert und gibt ihm bei jeder Frage die passenden Ausschnitte aus Ihren Dokumenten mit. Neue Dokumente sind damit sofort verfügbar, und jede Antwort lässt sich auf ihre Quelle zurückführen.',
+          },
+          {
+            q: 'Sind meine Daten bei einem RAG-System sicher?',
+            a: 'Das hängt von der Architektur ab. Ich plane Hosting in der EU oder der Schweiz, Zugriffsrechte auf Dokumentebene und Modelle mit vertraglich ausgeschlossenem Training auf Ihren Daten. Wo nötig, lassen sich auch selbst gehostete Modelle einsetzen.',
+          },
+          {
+            q: 'Wie verhindert man falsche Antworten?',
+            a: 'Ganz ausschließen lässt es sich nicht, aber stark reduzieren: mit guter Aufbereitung der Dokumente, Quellenangaben, einer klaren Anweisung, ohne passende Quelle nicht zu raten, und einem festen Satz von Testfragen, mit dem jede Änderung gemessen wird.',
+          },
+          {
+            q: 'Wie lange dauert ein erstes RAG-System?',
+            a: 'Ein erster Prototyp mit einem Teil Ihrer Dokumente ist meist in wenigen Wochen nutzbar. Danach geht es um Qualität, Rechte und Integration in Ihre Systeme.',
+          },
+        ],
+      }
+    : {
+        title: 'RAG development and RAG consulting: AI that answers from your own data',
+        metaTitle: 'RAG Development & RAG Consulting — Boris Szelcsanyi',
+        description:
+          'RAG systems and AI chatbots on your own documents: development and consulting for companies in Switzerland, DACH and the EU, with cited sources, GDPR-compliant.',
+        eyebrow: 'RAG development',
+        intro:
+          'RAG (retrieval-augmented generation) connects a language model to your own documents: the system first finds the relevant passages in manuals, PDFs or databases, and only then lets the model answer, with the source cited. I build RAG systems and AI chatbots for companies, and advise teams that want to build one themselves or improve one they already have.',
+        sections: [
+          {
+            h: 'What a RAG system is good for',
+            p: 'Anywhere knowledge is spread across many documents and staff or customers need a reliable answer fast: internal knowledge bases, manuals and policies, product and support knowledge, contracts and technical documentation. Unlike a general chatbot, a RAG system answers from your material and shows where each answer comes from.',
+          },
+          {
+            h: 'RAG development: what I build',
+            p: 'The whole chain: ingesting and cleaning the documents, splitting them into meaningful chunks, embeddings and vector search, often combined with classic full-text search, answer generation with citations, access rights so nobody gets answers from documents they may not see, and an interface as a web app, chat or API. On request I connect the system to existing AI assistants through MCP.',
+          },
+          {
+            h: 'RAG consulting: when you build it yourself',
+            p: 'For teams planning a RAG system, or with one that does not answer well enough: architecture review, choice of model, vector database and hosting, a strategy for preparing the documents, test questions and metrics for answer quality, and GDPR data protection. The result is a concrete, prioritised plan your team can carry out.',
+          },
+          {
+            h: 'Experience from my own product',
+            p: 'Fragdo, an AI assistant for franchise and system gastronomy, is exactly this kind of system: branches ask about recipes, HACCP and key figures and get the answer from the system’s own documents, each with its source. I owned the concept, architecture and MVP as tech lead; it has been live since October 2026.',
+          },
+        ],
+        proofTitle: 'RAG in production',
+        faqTitle: 'Frequently asked questions',
+        faq: [
+          {
+            q: 'What is the difference between RAG and fine-tuning?',
+            a: 'Fine-tuning changes the model itself. RAG leaves the model as it is and hands it the relevant passages from your documents with every question. New documents are available immediately, and every answer can be traced to its source.',
+          },
+          {
+            q: 'Is my data safe in a RAG system?',
+            a: 'That depends on the architecture. I plan for hosting in the EU or Switzerland, document-level access rights, and models whose contracts exclude training on your data. Where needed, self-hosted models are an option too.',
+          },
+          {
+            q: 'How do you prevent wrong answers?',
+            a: 'You cannot rule them out entirely, but you can cut them sharply: good document preparation, citations, a clear instruction not to guess without a matching source, and a fixed set of test questions that every change is measured against.',
+          },
+          {
+            q: 'How long does a first RAG system take?',
+            a: 'A first prototype on part of your documents is usually usable within a few weeks. After that the work is about quality, permissions and integration with your systems.',
+          },
+        ],
+      }
+---
+
+<ServiceLanding
+  lang={lang}
+  path="/rag-development"
+  eyebrowRef="§ RAG"
+  serviceName="RAG development and consulting"
+  proofSlugs={['fragdo']}
+  relatedPosts={['single-source-of-truth-knowledge-system']}
+  copy={copy}
+/>

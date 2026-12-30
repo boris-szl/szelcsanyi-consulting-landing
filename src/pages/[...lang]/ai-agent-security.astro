@@ -1,0 +1,119 @@
+---
+/* Landing page for agentic AI cybersecurity (DACH + EN). */
+import ServiceLanding from '@/components/ServiceLanding.astro'
+import type { LandingCopy } from '@/lib/landing'
+import { localePaths, langParam } from '@/i18n'
+
+export function getStaticPaths() {
+  return localePaths()
+}
+
+const lang = langParam(Astro.params.lang)
+
+const copy: LandingCopy =
+  lang === 'de'
+    ? {
+        title: 'Sicherheit für KI-Agenten: Agentic AI und MCP sicher einsetzen',
+        metaTitle: 'Sicherheit für KI-Agenten & MCP — Boris Szelcsanyi',
+        description:
+          'Sicherheit für KI-Agenten und MCP-Server: Prompt Injection, Berechtigungen, Datenabfluss und Audit – Beratung und Umsetzung für Unternehmen in der Schweiz und DACH.',
+        eyebrow: 'Agentic AI Security',
+        intro:
+          'KI-Agenten lesen E-Mails, rufen Werkzeuge auf und handeln in Ihren Systemen. Damit wird jede Eingabe, die ein Agent liest, zu einer möglichen Anweisung, und jedes Werkzeug zu einer möglichen Angriffsfläche. Ich helfe Unternehmen, KI-Agenten und MCP-Server so zu bauen und abzusichern, dass sie nützlich bleiben, ohne zum Einfallstor zu werden.',
+        sections: [
+          {
+            h: 'Die neuen Risiken durch KI-Agenten',
+            p: 'Prompt Injection, direkt durch Nutzer oder indirekt über Webseiten, Dokumente und E-Mails, die der Agent verarbeitet. Zu weit gefasste Berechtigungen, mit denen ein Agent Daten löschen, versenden oder bezahlen kann. Datenabfluss über Werkzeugaufrufe, unsichere MCP-Server von Drittanbietern und fehlende Nachvollziehbarkeit, wer was ausgelöst hat. Die OWASP Top 10 für LLM-Anwendungen führen Prompt Injection an erster Stelle.',
+          },
+          {
+            h: 'Wie ich KI-Agenten absichere',
+            p: 'Ein Bedrohungsmodell für jeden Agenten und jedes Werkzeug. Minimale Rechte pro Werkzeug, getrennte Identitäten statt geteilter Schlüssel und Authentifizierung per OAuth für MCP-Server. Bestätigung durch einen Menschen vor folgenreichen Aktionen, Trennung von vertrauenswürdigen und nicht vertrauenswürdigen Eingaben, Protokollierung jedes Werkzeugaufrufs sowie Red-Teaming mit gezielten Angriffsszenarien vor dem Go-live.',
+          },
+          {
+            h: 'KI-Agenten in der Cyberabwehr',
+            p: 'Agenten verändern auch die Angreiferseite. Ich untersuche, wie sich KI-Angriffsagenten verhalten, etwa ob sie Honeypots erkennen, und nutze das für die Verteidigung: bessere Täuschung, bessere Erkennung und ein realistischeres Bild davon, was ein automatisierter Angreifer mit Ihrer Angriffsfläche anfangen kann.',
+          },
+          {
+            h: 'Warum ich',
+            p: 'Ich baue MCP-Server und KI-Funktionen für meine eigenen Produkte OnDuty und Nisura und betreibe sie produktiv, mit echten Kundendaten und echten Berechtigungen. Nisura bewertet Angriffsflächen mit aktueller Threat Intelligence. Ich kenne also beide Seiten: wie man Agenten nützlich macht und wo sie angreifbar werden.',
+          },
+        ],
+        proofTitle: 'Produkte mit KI-Agenten und Sicherheitsschwerpunkt',
+        faqTitle: 'Häufige Fragen',
+        faq: [
+          {
+            q: 'Was ist Prompt Injection?',
+            a: 'Ein Angriff, bei dem Text, den ein KI-Modell verarbeitet, als Anweisung missbraucht wird. Bei indirekter Prompt Injection steckt die Anweisung in einer Webseite, einem Dokument oder einer E-Mail, die der Agent liest, und bringt ihn dazu, etwas zu tun, was der Nutzer nie wollte.',
+          },
+          {
+            q: 'Sind MCP-Server ein Sicherheitsrisiko?',
+            a: 'Sie können es sein. Ein MCP-Server gibt einem KI-Assistenten Zugriff auf Ihre Systeme. Ohne saubere Authentifizierung, minimale Rechte und Protokollierung wird er zur Hintertür. Richtig gebaut ist er kontrollierbarer als manche klassische Schnittstelle.',
+          },
+          {
+            q: 'Lässt sich Prompt Injection vollständig verhindern?',
+            a: 'Nach heutigem Stand nicht. Deshalb setze ich auf Begrenzung des Schadens: Ein Agent darf nur das, was er für seine Aufgabe braucht, und folgenreiche Aktionen brauchen eine Bestätigung.',
+          },
+          {
+            q: 'Hängt das mit NIS2 zusammen?',
+            a: 'Ja. Setzt ein NIS2-pflichtiges Unternehmen KI-Agenten ein, gehören sie zum Risikomanagement nach Art. 21, etwa bei Zugriffskontrolle, Lieferkettensicherheit und dem Umgang mit Vorfällen.',
+          },
+        ],
+      }
+    : {
+        title: 'Security for AI agents: running agentic AI and MCP safely',
+        metaTitle: 'Agentic AI Security for Agents & MCP — Boris Szelcsanyi',
+        description:
+          'Security for AI agents and MCP servers: prompt injection, permissions, data exfiltration and audit — consulting and implementation for companies in Switzerland and DACH.',
+        eyebrow: 'Agentic AI security',
+        intro:
+          'AI agents read email, call tools and act inside your systems. That turns every input an agent reads into a possible instruction, and every tool into a possible attack surface. I help companies build and secure AI agents and MCP servers so they stay useful without becoming a way in.',
+        sections: [
+          {
+            h: 'The new risks AI agents bring',
+            p: 'Prompt injection, directly from users or indirectly through web pages, documents and emails the agent processes. Over-broad permissions that let an agent delete, send or pay. Data exfiltration through tool calls, insecure third-party MCP servers, and no record of who triggered what. The OWASP Top 10 for LLM Applications ranks prompt injection first.',
+          },
+          {
+            h: 'How I secure AI agents',
+            p: 'A threat model for every agent and every tool. Least privilege per tool, separate identities instead of shared keys, and OAuth authentication for MCP servers. Human confirmation before consequential actions, separation of trusted and untrusted input, logging of every tool call, and red-teaming with targeted attack scenarios before go-live.',
+          },
+          {
+            h: 'AI agents in cyber defence',
+            p: 'Agents change the attacker’s side too. I study how AI attack agents behave — for example whether they spot honeypots — and use that for defence: better deception, better detection, and a more realistic picture of what an automated attacker can do with your attack surface.',
+          },
+          {
+            h: 'Why me',
+            p: 'I build MCP servers and AI features for my own products, OnDuty and Nisura, and run them in production with real customer data and real permissions. Nisura scores attack surfaces against live threat intelligence. So I know both sides: how to make agents useful, and where they become vulnerable.',
+          },
+        ],
+        proofTitle: 'Products with AI agents and a security focus',
+        faqTitle: 'Frequently asked questions',
+        faq: [
+          {
+            q: 'What is prompt injection?',
+            a: 'An attack in which text an AI model processes is abused as an instruction. With indirect prompt injection, the instruction hides in a web page, document or email the agent reads, and makes it do something the user never intended.',
+          },
+          {
+            q: 'Are MCP servers a security risk?',
+            a: 'They can be. An MCP server gives an AI assistant access to your systems. Without proper authentication, least privilege and logging it becomes a back door. Built properly, it is more controllable than many classic APIs.',
+          },
+          {
+            q: 'Can prompt injection be prevented completely?',
+            a: 'Not with today’s models. That is why I focus on limiting the damage: an agent may only do what its task needs, and consequential actions require confirmation.',
+          },
+          {
+            q: 'How does this relate to NIS2?',
+            a: 'Directly. When a company in NIS2 scope uses AI agents, they are part of its Art. 21 risk management — access control, supply-chain security and incident handling among them.',
+          },
+        ],
+      }
+---
+
+<ServiceLanding
+  lang={lang}
+  path="/ai-agent-security"
+  eyebrowRef="§ SEC"
+  serviceName="AI agent security"
+  proofSlugs={['nisura', 'onduty']}
+  relatedPosts={['ai-agents-and-honeypots', 'mcp-first-saas', 'pricing-cyber-risk-in-euros']}
+  copy={copy}
+/>

@@ -14,8 +14,8 @@ export interface Service {
   summary: string
   detail: string
   icon: IconName
-  /** Dedicated landing page for this service, if there is one. */
-  landing?: string
+  /** Dedicated landing pages for this service, linked from its card. */
+  landing?: string[]
 }
 
 export const services: Service[] = [
@@ -26,7 +26,7 @@ export const services: Service[] = [
     detail:
       'From zero-to-one product architecture to team and hiring decisions. I set the technical direction for early-stage companies and stay accountable for shipping it — as a founder does, not a contractor passing through.',
     icon: 'Boxes',
-    landing: '/fractional-cto',
+    landing: ['/fractional-cto'],
   },
   {
     ref: 'S-02',
@@ -35,7 +35,7 @@ export const services: Service[] = [
     detail:
       'Domain modelling, APIs, real-time location and scheduling, and data pipelines built for the failure modes. TypeScript, Node, Postgres, and event-driven services — GDPR-aware and EU-hosted when it matters.',
     icon: 'Server',
-    landing: '/mvp-development',
+    landing: ['/mvp-development', '/rag-development'],
   },
   {
     ref: 'S-03',
@@ -68,6 +68,7 @@ export const services: Service[] = [
     detail:
       'Architecture reviews, build-vs-buy calls, security and compliance posture, and roadmap sanity checks. Embedded part-time or by the engagement — direct, with the trade-offs on the table. I advise security companies in Austria and the UAE on digitising their operations.',
     icon: 'Compass',
+    landing: ['/nis2', '/ai-agent-security'],
   },
 ]
 

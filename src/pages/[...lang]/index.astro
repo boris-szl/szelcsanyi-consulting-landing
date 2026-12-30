@@ -63,6 +63,15 @@ const specRows: [string, string][] = [
 */
 const latest = (await postsIn(lang)).slice(0, 2)
 
+/* Link text for the service cards' landing-page links. */
+const landingLabels: Record<string, Record<'en' | 'de', string>> = {
+  '/fractional-cto': { en: 'Fractional CTO', de: 'Fractional CTO' },
+  '/mvp-development': { en: 'MVP development', de: 'MVP-Entwicklung' },
+  '/rag-development': { en: 'RAG development & consulting', de: 'RAG-Entwicklung & Beratung' },
+  '/nis2': { en: 'NIS2 consulting & implementation', de: 'NIS2-Beratung & Umsetzung' },
+  '/ai-agent-security': { en: 'AI agent security', de: 'Sicherheit für KI-Agenten' },
+}
+
 const featured = ['fragdo', 'nisura', 'onduty'].map(
   (slug) => projects.find((p) => p.slug === slug)!,
 )
@@ -70,7 +79,7 @@ const featured = ['fragdo', 'nisura', 'onduty'].map(
 const title = lang === 'de' ? 'Boris Szelcsanyi — Softwareentwickler & Fractional CTO' : config.seo.title
 const description =
   lang === 'de'
-    ? 'Boris Szelcsanyi — freiberuflicher Softwareentwickler und Fractional CTO. Ich baue und verantworte die Technik hinter Security- und Marktplatz-Produkten in EU, VAE und Türkei.'
+    ? 'Boris Szelcsanyi — freiberuflicher Softwareentwickler und Fractional CTO mit Schwerpunkt Cybersecurity: NIS2 und Sicherheit für KI-Agenten. St. Gallen und Wien.'
     : config.seo.description
 
 const jsonLd = [
@@ -227,15 +236,19 @@ const jsonLd = [
                 <p class="mt-1 text-sm font-medium text-accent">{service.summary}</p>
                 <p class="mt-3 text-sm leading-relaxed text-muted">{service.detail}</p>
                 {service.landing && (
-                  <a
-                    href={localizePath(service.landing, lang)}
-                    class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-ink underline-offset-4 hover:text-accent hover:underline"
-                  >
-                    {service.landing === '/fractional-cto'
-                      ? lang === 'de' ? 'Mehr zum Fractional CTO' : 'More on fractional CTO work'
-                      : lang === 'de' ? 'Mehr zur MVP-Entwicklung' : 'More on MVP development'}
-                    <ArrowRight class="size-3.5" />
-                  </a>
+                  <ul class="mt-4 flex flex-col gap-1.5">
+                    {service.landing.map((to) => (
+                      <li>
+                        <a
+                          href={localizePath(to, lang)}
+                          class="inline-flex items-center gap-1 text-sm font-medium text-ink underline-offset-4 hover:text-accent hover:underline"
+                        >
+                          {landingLabels[to]?.[lang] ?? to}
+                          <ArrowRight class="size-3.5" />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
                 )}
               </SpotlightCard>
             </Reveal>
