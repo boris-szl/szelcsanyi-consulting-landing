@@ -109,6 +109,8 @@ export function businessNode(): Node {
       'NIS2 consulting',
       'AI agent security',
       'RAG development',
+      'AI consulting',
+      'MCP server development',
       'MVP development',
       'Software architecture',
       'Backend engineering',

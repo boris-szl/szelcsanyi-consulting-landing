@@ -1,0 +1,119 @@
+---
+/* Landing page for AI consulting: KI-Beratung, KI-Agenten, KI-Automatisierung (DACH + EN). */
+import ServiceLanding from '@/components/ServiceLanding.astro'
+import type { LandingCopy } from '@/lib/landing'
+import { localePaths, langParam } from '@/i18n'
+
+export function getStaticPaths() {
+  return localePaths()
+}
+
+const lang = langParam(Astro.params.lang)
+
+const copy: LandingCopy =
+  lang === 'de'
+    ? {
+        title: 'KI-Beratung für Unternehmen: KI-Agenten, RAG und Automatisierung, die wirklich laufen',
+        metaTitle: 'KI-Beratung & KI-Agenten für Unternehmen — Boris Szelcsanyi',
+        description:
+          'KI-Beratung und Umsetzung für KMU in der Schweiz und DACH: KI-Agenten, RAG-Systeme, MCP-Server und Automatisierung – sicher, DSGVO-konform und mit messbarem Nutzen.',
+        eyebrow: 'KI-Beratung',
+        intro:
+          'Ich berate Unternehmen dabei, wo KI im eigenen Betrieb tatsächlich Zeit oder Geld spart, und setze es anschließend selbst um: KI-Agenten, die Aufgaben in Ihren Systemen erledigen, RAG-Systeme, die aus Ihren Dokumenten antworten, MCP-Server, die Ihre Software für ChatGPT und Claude öffnen, und Automatisierungen zwischen bestehenden Werkzeugen. Beratung und Entwicklung aus einer Hand, ohne Agentur dazwischen.',
+        sections: [
+          {
+            h: 'Wo KI im Unternehmen hilft',
+            p: 'Am meisten bringt KI dort, wo heute Menschen Informationen suchen, abschreiben oder zwischen Systemen übertragen: Fragen zu internen Richtlinien und Handbüchern, Belege und E-Mails auslesen, Anfragen vorsortieren, Berichte entwerfen, Planungen vorschlagen. Weniger geeignet ist sie für Entscheidungen, bei denen jeder Fehler teuer ist und niemand das Ergebnis prüft.',
+          },
+          {
+            h: 'Was die Beratung umfasst',
+            p: 'Eine Bestandsaufnahme Ihrer Abläufe und Daten, eine Liste von Anwendungsfällen mit Aufwand, Nutzen und Risiko, die Auswahl von Modellen und Anbietern mit Blick auf Datenschutz und Hosting in der EU oder der Schweiz, eine Einschätzung nach EU AI Act sowie ein Plan, welcher Anwendungsfall zuerst kommt. Danach baue ich den ersten Prototyp, damit Sie am echten System sehen, ob es funktioniert.',
+          },
+          {
+            h: 'KI-Agenten und Automatisierung',
+            p: 'Ein KI-Agent erledigt eine Aufgabe in mehreren Schritten selbstständig, indem er Werkzeuge aufruft: im CRM nachsehen, eine Antwort entwerfen, einen Termin vorschlagen. Ich baue Agenten mit klar begrenzten Rechten, Bestätigung vor folgenreichen Aktionen und einem Protokoll jedes Schritts, damit Sie jederzeit nachvollziehen können, was passiert ist.',
+          },
+          {
+            h: 'Warum ich',
+            p: 'Ich setze KI in meinen eigenen Produkten produktiv ein: Fragdo beantwortet Fragen aus den Dokumenten eines Franchise-Systems, OnDuty und Nisura lassen sich über MCP aus ChatGPT und Claude bedienen. Mein Schwerpunkt Cybersecurity sorgt dafür, dass Sicherheit und Datenschutz von Anfang an mitgeplant sind, nicht erst bei der Abnahme.',
+          },
+        ],
+        proofTitle: 'KI im Einsatz in meinen Produkten',
+        faqTitle: 'Häufige Fragen',
+        faq: [
+          {
+            q: 'Was kostet KI-Beratung?',
+            a: 'Das hängt vom Umfang ab. Ein typischer Einstieg ist ein Workshop mit Bestandsaufnahme und priorisierter Liste von Anwendungsfällen, gefolgt von einem Prototyp für den wichtigsten Fall. Den Rahmen klären wir im ersten Gespräch.',
+          },
+          {
+            q: 'Was ist der Unterschied zwischen einem Chatbot und einem KI-Agenten?',
+            a: 'Ein Chatbot beantwortet Fragen. Ein KI-Agent handelt: Er ruft Werkzeuge auf, liest und schreibt in Ihren Systemen und erledigt Aufgaben in mehreren Schritten. Deshalb braucht er klar begrenzte Rechte und Kontrollen.',
+          },
+          {
+            q: 'Sind meine Daten sicher, wenn wir KI einsetzen?',
+            a: 'Mit der richtigen Architektur ja: Anbieter mit vertraglich ausgeschlossenem Training auf Ihren Daten, Hosting in der EU oder der Schweiz, Zugriffsrechte auf Dokumentebene und bei Bedarf selbst gehostete Modelle.',
+          },
+          {
+            q: 'Betrifft uns der EU AI Act?',
+            a: 'Fast jedes Unternehmen, das KI einsetzt, hat Pflichten, etwa zur KI-Kompetenz der Mitarbeitenden und zur Transparenz. Strengere Regeln gelten für Hochrisiko-Anwendungen, zum Beispiel im Personalbereich. Ich prüfe das als Teil der Beratung.',
+          },
+        ],
+      }
+    : {
+        title: 'AI consulting for companies: AI agents, RAG and automation that actually run',
+        metaTitle: 'AI Consulting & AI Agents for Companies — Boris Szelcsanyi',
+        description:
+          'AI consulting and implementation for SMEs in Switzerland, DACH and the EU: AI agents, RAG systems, MCP servers and automation — secure, GDPR-compliant and measurable.',
+        eyebrow: 'AI consulting',
+        intro:
+          'I help companies find where AI actually saves time or money in their operations, then build it myself: AI agents that complete tasks in your systems, RAG systems that answer from your documents, MCP servers that open your software to ChatGPT and Claude, and automation between the tools you already use. Consulting and engineering from one person, no agency in between.',
+        sections: [
+          {
+            h: 'Where AI helps a company',
+            p: 'AI pays off most where people today search for information, copy it, or move it between systems: questions about internal policies and manuals, reading receipts and emails, triaging requests, drafting reports, proposing schedules. It is less suited to decisions where every mistake is expensive and nobody checks the result.',
+          },
+          {
+            h: 'What the consulting covers',
+            p: 'A review of your processes and data, a list of use cases with effort, value and risk, the choice of models and providers with data protection and EU or Swiss hosting in mind, an EU AI Act assessment, and a plan for which use case comes first. Then I build the first prototype, so you see on the real system whether it works.',
+          },
+          {
+            h: 'AI agents and automation',
+            p: 'An AI agent completes a multi-step task on its own by calling tools: checking the CRM, drafting a reply, proposing a meeting. I build agents with tightly limited permissions, confirmation before consequential actions, and a log of every step, so you can always trace what happened.',
+          },
+          {
+            h: 'Why me',
+            p: 'I run AI in production in my own products: Fragdo answers questions from a franchise system’s documents, and OnDuty and Nisura can be operated from ChatGPT and Claude through MCP. My focus on cybersecurity means security and data protection are designed in from the start, not added at sign-off.',
+          },
+        ],
+        proofTitle: 'AI in production in my products',
+        faqTitle: 'Frequently asked questions',
+        faq: [
+          {
+            q: 'What does AI consulting cost?',
+            a: 'It depends on the scope. A typical start is a workshop with a review and a prioritised list of use cases, followed by a prototype for the most important one. We settle the frame in the first call.',
+          },
+          {
+            q: 'What is the difference between a chatbot and an AI agent?',
+            a: 'A chatbot answers questions. An AI agent acts: it calls tools, reads and writes in your systems and completes multi-step tasks. That is why it needs tightly limited permissions and controls.',
+          },
+          {
+            q: 'Is my data safe when we use AI?',
+            a: 'With the right architecture, yes: providers whose contracts exclude training on your data, hosting in the EU or Switzerland, document-level access rights, and self-hosted models where needed.',
+          },
+          {
+            q: 'Does the EU AI Act affect us?',
+            a: 'Almost every company that uses AI has duties, such as AI literacy for staff and transparency. Stricter rules apply to high-risk uses, for example in HR. I assess this as part of the consulting.',
+          },
+        ],
+      }
+---
+
+<ServiceLanding
+  lang={lang}
+  path="/ai-consulting"
+  eyebrowRef="§ AI"
+  serviceName="AI consulting"
+  proofSlugs={['fragdo', 'onduty', 'nisura']}
+  relatedPosts={['eu-ai-act-guide', 'mcp-first-saas', 'single-source-of-truth-knowledge-system']}
+  copy={copy}
+/>

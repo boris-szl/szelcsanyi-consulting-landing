@@ -1,0 +1,119 @@
+---
+/* Landing page for MCP server development (DACH + EN). */
+import ServiceLanding from '@/components/ServiceLanding.astro'
+import type { LandingCopy } from '@/lib/landing'
+import { localePaths, langParam } from '@/i18n'
+
+export function getStaticPaths() {
+  return localePaths()
+}
+
+const lang = langParam(Astro.params.lang)
+
+const copy: LandingCopy =
+  lang === 'de'
+    ? {
+        title: 'MCP-Server-Entwicklung: Ihr Produkt in ChatGPT, Claude und KI-Agenten',
+        metaTitle: 'MCP-Server entwickeln lassen — Boris Szelcsanyi',
+        description:
+          'MCP-Server-Entwicklung für SaaS-Produkte und interne Systeme: sichere Anbindung an ChatGPT, Claude und KI-Agenten, mit OAuth, Berechtigungen und Audit-Log.',
+        eyebrow: 'MCP-Server',
+        intro:
+          'Ein MCP-Server (Model Context Protocol) macht Ihr Produkt oder Ihre internen Systeme für KI-Assistenten wie ChatGPT und Claude sowie für KI-Agenten nutzbar: Sie können darin lesen und handeln, ohne dass die Nutzer das Chatfenster verlassen. Ich entwickle MCP-Server für SaaS-Produkte und Unternehmenssysteme und betreibe selbst zwei produktiv, für OnDuty und Nisura.',
+        sections: [
+          {
+            h: 'Was ein MCP-Server leistet',
+            p: 'MCP ist der offene Standard, über den ChatGPT, Claude und die meisten Agenten-Werkzeuge externe Systeme anbinden. Ein MCP-Server stellt Werkzeuge (Aktionen), Ressourcen (Daten) und Prompts bereit. Für Ihre Nutzer heißt das: Sie fragen im Assistenten nach dem Dienstplan, dem offenen Ticket oder der Risikobewertung und bekommen die Antwort aus Ihrem System, kombiniert mit Kalender, E-Mail und Dokumenten im selben Gespräch.',
+          },
+          {
+            h: 'Was ich baue',
+            p: 'Einen MCP-Server, der zu Ihrem Produkt passt, statt jeden API-Endpunkt einzeln als Werkzeug auszugeben: Werkzeuge, die ganze Aufgaben abbilden, Anmeldung per OAuth im Namen des Nutzers, dieselben Berechtigungen wie in Ihrer App, Vorschau und Bestätigung vor schreibenden Aktionen, ein Audit-Log für jeden Aufruf, Tests für die Werkzeugauswahl sowie Betrieb über Streamable HTTP mit Monitoring.',
+          },
+          {
+            h: 'So läuft ein Projekt ab',
+            p: 'Wir starten mit den drei oder vier Fragen, die Ihre Kunden am häufigsten stellen, und bauen dafür einen lesenden MCP-Server. Der ist in wenigen Wochen produktiv und birgt kaum Risiko. Danach kommen schreibende Aktionen einzeln hinzu, jeweils mit Bestätigung und Audit, sobald klar ist, welche die Nutzer wirklich brauchen. Auf Wunsch übernehme ich auch die Einreichung in die Verzeichnisse von ChatGPT und Claude.',
+          },
+          {
+            h: 'Warum ich',
+            p: 'Bei OnDuty planen Disponenten Schichten über den Konnektor, weil sie selten am Schreibtisch sitzen, wenn eine Lücke entsteht. Bei Nisura holen Risikoverantwortliche die Analyse direkt in das Dokument, an dem sie gerade schreiben. Ich kenne also nicht nur das Protokoll, sondern auch die Fragen, die im Betrieb auftauchen: Berechtigungen, Prompt Injection, Token-Umfang und Nachvollziehbarkeit.',
+          },
+        ],
+        proofTitle: 'Produkte mit MCP-Server im Einsatz',
+        faqTitle: 'Häufige Fragen',
+        faq: [
+          {
+            q: 'Was ist MCP?',
+            a: 'Das Model Context Protocol ist ein offener Standard, über den KI-Anwendungen mit externen Systemen sprechen. ChatGPT, Claude und die meisten Agenten-Werkzeuge unterstützen ihn. Ein MCP-Server wird damit zu einer Art Schnittstelle für KI-Assistenten.',
+          },
+          {
+            q: 'Brauche ich dafür eine bestehende API?',
+            a: 'Es hilft, ist aber keine Voraussetzung. Oft baue ich den MCP-Server direkt auf der Geschäftslogik des Produkts auf, damit er dieselben Regeln und Berechtigungen nutzt wie die App.',
+          },
+          {
+            q: 'Ist ein MCP-Server sicher?',
+            a: 'So sicher, wie er gebaut ist. Entscheidend sind Anmeldung per OAuth statt geteilter Schlüssel, minimale Rechte pro Werkzeug, Bestätigung vor schreibenden Aktionen und ein Audit-Log. Mehr dazu auf der Seite zur Sicherheit von KI-Agenten.',
+          },
+          {
+            q: 'In welcher Sprache entwickelst du MCP-Server?',
+            a: 'Meist in TypeScript mit dem offiziellen SDK, bei Bedarf auch in Python. Betrieben wird über Streamable HTTP, sodass der Server in ChatGPT, Claude und eigenen Agenten gleichermaßen funktioniert.',
+          },
+        ],
+      }
+    : {
+        title: 'MCP server development: your product inside ChatGPT, Claude and AI agents',
+        metaTitle: 'MCP Server Development — Boris Szelcsanyi',
+        description:
+          'MCP server development for SaaS products and internal systems: secure connection to ChatGPT, Claude and AI agents, with OAuth, permissions and an audit log.',
+        eyebrow: 'MCP servers',
+        intro:
+          'An MCP server (Model Context Protocol) makes your product or internal systems usable from AI assistants such as ChatGPT and Claude, and from AI agents: they can read and act in it without users leaving the chat window. I build MCP servers for SaaS products and company systems, and run two in production myself, for OnDuty and Nisura.',
+        sections: [
+          {
+            h: 'What an MCP server does',
+            p: 'MCP is the open standard ChatGPT, Claude and most agent tools use to connect external systems. An MCP server exposes tools (actions), resources (data) and prompts. For your users that means asking the assistant for the roster, the open ticket or the risk assessment and getting the answer from your system, combined with their calendar, email and documents in the same conversation.',
+          },
+          {
+            h: 'What I build',
+            p: 'An MCP server shaped around your product instead of one tool per API endpoint: tools that represent whole tasks, OAuth sign-in on behalf of the user, the same permissions as your app, a preview and confirmation before write actions, an audit log for every call, tests for tool selection, and operation over Streamable HTTP with monitoring.',
+          },
+          {
+            h: 'How a project runs',
+            p: 'We start with the three or four questions your customers ask most and build a read-only MCP server for them. It is in production within weeks and carries little risk. Write actions follow one at a time, each with confirmation and audit, once it is clear which ones users actually need. On request I also handle submission to the ChatGPT and Claude directories.',
+          },
+          {
+            h: 'Why me',
+            p: 'At OnDuty, dispatchers plan shifts through the connector, because they are rarely at a desk when a gap opens. At Nisura, risk owners pull the analysis straight into the document they are writing. So I know not only the protocol but the questions that come up in production: permissions, prompt injection, token scope and traceability.',
+          },
+        ],
+        proofTitle: 'Products with an MCP server in production',
+        faqTitle: 'Frequently asked questions',
+        faq: [
+          {
+            q: 'What is MCP?',
+            a: 'The Model Context Protocol is an open standard AI applications use to talk to external systems. ChatGPT, Claude and most agent tools support it, which turns an MCP server into a kind of API for AI assistants.',
+          },
+          {
+            q: 'Do I need an existing API?',
+            a: 'It helps, but it is not required. I often build the MCP server directly on the product’s business logic so it uses the same rules and permissions as the app.',
+          },
+          {
+            q: 'Is an MCP server secure?',
+            a: 'As secure as it is built. What matters is OAuth sign-in instead of shared keys, least privilege per tool, confirmation before write actions, and an audit log. More on the AI agent security page.',
+          },
+          {
+            q: 'Which language do you build MCP servers in?',
+            a: 'Mostly TypeScript with the official SDK, Python where it fits. They run over Streamable HTTP, so the same server works in ChatGPT, Claude and your own agents.',
+          },
+        ],
+      }
+---
+
+<ServiceLanding
+  lang={lang}
+  path="/mcp-server-development"
+  eyebrowRef="§ MCP"
+  serviceName="MCP server development"
+  proofSlugs={['onduty', 'nisura']}
+  relatedPosts={['mcp-server-guide', 'mcp-first-saas', 'ai-agents-and-honeypots']}
+  copy={copy}
+/>

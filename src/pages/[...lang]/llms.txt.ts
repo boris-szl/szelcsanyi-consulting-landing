@@ -83,6 +83,8 @@ ${roles
 - [About](${path('/about')}): Background, track record, education, and working principles.
 - [Fractional CTO](${path('/fractional-cto')}): Part-time technical leadership for startups and SMEs in Switzerland, Austria, Germany and the EU — scope, engagement model and FAQ.
 - [MVP development](${path('/mvp-development')}): Building MVPs for startups and SMEs — scope, process, technology, code ownership and FAQ.
+- [AI consulting](${path('/ai-consulting')}): AI consulting and implementation for SMEs: use-case assessment, AI agents, automation, model and hosting choice, EU AI Act check.
+- [MCP server development](${path('/mcp-server-development')}): Building MCP servers that connect a product to ChatGPT, Claude and AI agents, with OAuth, shared permissions, confirmed writes and audit logs.
 - [RAG development & consulting](${path('/rag-development')}): RAG systems and AI chatbots on a company's own documents, with citations; build and advisory.
 - [NIS2 consulting & implementation](${path('/nis2')}): Scope check, Art. 21 measures, Art. 23 reporting, cyber risk in euros; consulting plus hands-on technical implementation for Austria, Germany and Switzerland.
 - [AI agent security](${path('/ai-agent-security')}): Securing AI agents and MCP servers against prompt injection, over-broad permissions and data exfiltration; AI attack agents in defence.
